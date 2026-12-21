@@ -1,0 +1,30 @@
+{
+  "Volve": {
+    "lstm": {
+      "Ridge": { "length": 5, "alpha": 10.0 },
+      "MLP": { "length": 5, "hidden": [32] }
+    },
+    "transformer": {
+      "Ridge": { "length": 5, "alpha": 10.0 },
+      "MLP": { "length": 5, "hidden": [32] }
+    },
+    "xgboost": {
+      "Ridge": { "length": 20, "alpha": 10.0 },
+      "MLP": { "length": 5, "hidden": [16] }
+    }
+  },
+  "Hill of Towie": {
+    "lstm": {
+      "Ridge": { "length": 5, "alpha": 0.1 },
+      "MLP": { "length": 5, "hidden": [16] }
+    },
+    "transformer": {
+      "Ridge": { "length": 20, "alpha": 10.0 },
+      "MLP": { "length": 5, "hidden": [16] }
+    },
+    "xgboost": {
+      "Ridge": { "length": 5, "alpha": 10.0 },
+      "MLP": { "length": 5, "hidden": [16] }
+    }
+  }
+}

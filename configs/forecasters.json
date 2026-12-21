@@ -1,0 +1,133 @@
+{
+  "oil_transformer_1": {
+    "d_model": 64,
+    "heads": 2,
+    "ff_dim": 128,
+    "layers": 2,
+    "dropout": 0.22,
+    "lr": 9e-05,
+    "batch_size": 63
+  },
+  "oil_lstm_1": {
+    "units": 64,
+    "layers": 1,
+    "dense": 64,
+    "dropout": 0.1,
+    "lr": 0.0001,
+    "batch_size": 63
+  },
+  "oil_xgboost_1": {
+    "n_estimators": 800,
+    "max_depth": 3,
+    "learning_rate": 0.02,
+    "min_child_weight": 1,
+    "subsample": 0.85,
+    "colsample_bytree": 0.85,
+    "reg_alpha": 0.0,
+    "reg_lambda": 5.0
+  },
+  "oil_transformer_7": {
+    "d_model": 64,
+    "heads": 2,
+    "ff_dim": 128,
+    "layers": 2,
+    "dropout": 0.3,
+    "lr": 7e-05,
+    "batch_size": 63
+  },
+  "oil_lstm_7": {
+    "units": 64,
+    "layers": 1,
+    "dense": 64,
+    "dropout": 0.1,
+    "lr": 0.0001,
+    "batch_size": 63
+  },
+  "oil_xgboost_7": {
+    "n_estimators": 800,
+    "max_depth": 3,
+    "learning_rate": 0.02,
+    "min_child_weight": 1,
+    "subsample": 0.85,
+    "colsample_bytree": 0.85,
+    "reg_alpha": 0.0,
+    "reg_lambda": 5.0
+  },
+  "oil_transformer_14": {
+    "d_model": 64,
+    "heads": 2,
+    "ff_dim": 128,
+    "layers": 2,
+    "dropout": 0.22,
+    "lr": 9e-05,
+    "batch_size": 63
+  },
+  "oil_lstm_14": {
+    "units": 128,
+    "layers": 1,
+    "dense": 64,
+    "dropout": 0.3,
+    "lr": 7e-05,
+    "batch_size": 63
+  },
+  "oil_xgboost_14": {
+    "n_estimators": 800,
+    "max_depth": 3,
+    "learning_rate": 0.02,
+    "min_child_weight": 1,
+    "subsample": 0.85,
+    "colsample_bytree": 0.85,
+    "reg_alpha": 0.0,
+    "reg_lambda": 5.0
+  },
+  "wind_lstm_1": {
+    "units": 16,
+    "layers": 1,
+    "dense": 16,
+    "dropout": 0.1,
+    "lr": 0.001,
+    "batch_size": 64
+  },
+  "wind_lstm_6": {
+    "units": 16,
+    "layers": 1,
+    "dense": 16,
+    "dropout": 0.1,
+    "lr": 0.001,
+    "batch_size": 64
+  },
+  "wind_transformer_1": {
+    "d_model": 32,
+    "heads": 2,
+    "ff_dim": 64,
+    "layers": 1,
+    "dropout": 0.25,
+    "lr": 0.0003,
+    "batch_size": 64
+  },
+  "wind_transformer_6": {
+    "d_model": 16,
+    "heads": 2,
+    "ff_dim": 32,
+    "layers": 1,
+    "dropout": 0.1,
+    "lr": 0.001,
+    "batch_size": 64
+  },
+  "wind_xgboost_1": {
+    "max_depth": 2,
+    "learning_rate": 0.05,
+    "min_child_weight": 2,
+    "reg_lambda": 1.0,
+    "subsample": 0.85,
+    "colsample_bytree": 0.85
+  },
+  "wind_xgboost_6": {
+    "max_depth": 2,
+    "learning_rate": 0.05,
+    "min_child_weight": 2,
+    "reg_lambda": 1.0,
+    "subsample": 0.85,
+    "colsample_bytree": 0.85
+  }
+}

@@ -1,0 +1,829 @@
+id,dataset,model,site,horizon,seed,fold,phase,scale,case,epochs,fit_end
+oil_11_transformer_1_101_1,Volve,transformer,15/9-F-11,1,101,1,development,1362.32,oil_transformer_1,,
+oil_11_transformer_1_202_1,Volve,transformer,15/9-F-11,1,202,1,development,1362.32,oil_transformer_1,,
+oil_11_transformer_1_303_1,Volve,transformer,15/9-F-11,1,303,1,development,1362.32,oil_transformer_1,,
+oil_11_transformer_1_101_2,Volve,transformer,15/9-F-11,1,101,2,development,1362.32,oil_transformer_1,,
+oil_11_transformer_1_202_2,Volve,transformer,15/9-F-11,1,202,2,development,1362.32,oil_transformer_1,,
+oil_11_transformer_1_303_2,Volve,transformer,15/9-F-11,1,303,2,development,1362.32,oil_transformer_1,,
+oil_11_transformer_1_101_3,Volve,transformer,15/9-F-11,1,101,3,development,2064.61,oil_transformer_1,,
+oil_11_transformer_1_202_3,Volve,transformer,15/9-F-11,1,202,3,development,2064.61,oil_transformer_1,,
+oil_11_transformer_1_303_3,Volve,transformer,15/9-F-11,1,303,3,development,2064.61,oil_transformer_1,,
+oil_11_transformer_1_101_4,Volve,transformer,15/9-F-11,1,101,4,development,2064.61,oil_transformer_1,,
+oil_11_transformer_1_202_4,Volve,transformer,15/9-F-11,1,202,4,development,2064.61,oil_transformer_1,,
+oil_11_transformer_1_303_4,Volve,transformer,15/9-F-11,1,303,4,development,2064.61,oil_transformer_1,,
+oil_11_transformer_1_101_5,Volve,transformer,15/9-F-11,1,101,5,development,2064.61,oil_transformer_1,,
+oil_11_transformer_1_202_5,Volve,transformer,15/9-F-11,1,202,5,development,2064.61,oil_transformer_1,,
+oil_11_transformer_1_303_5,Volve,transformer,15/9-F-11,1,303,5,development,2064.61,oil_transformer_1,,
+oil_12_transformer_1_101_1,Volve,transformer,15/9-F-12,1,101,1,development,5901.84,oil_transformer_1,,
+oil_12_transformer_1_202_1,Volve,transformer,15/9-F-12,1,202,1,development,5901.84,oil_transformer_1,,
+oil_12_transformer_1_303_1,Volve,transformer,15/9-F-12,1,303,1,development,5901.84,oil_transformer_1,,
+oil_12_transformer_1_101_2,Volve,transformer,15/9-F-12,1,101,2,development,5901.84,oil_transformer_1,,
+oil_12_transformer_1_202_2,Volve,transformer,15/9-F-12,1,202,2,development,5901.84,oil_transformer_1,,
+oil_12_transformer_1_303_2,Volve,transformer,15/9-F-12,1,303,2,development,5901.84,oil_transformer_1,,
+oil_12_transformer_1_101_3,Volve,transformer,15/9-F-12,1,101,3,development,5901.84,oil_transformer_1,,
+oil_12_transformer_1_202_3,Volve,transformer,15/9-F-12,1,202,3,development,5901.84,oil_transformer_1,,
+oil_12_transformer_1_303_3,Volve,transformer,15/9-F-12,1,303,3,development,5901.84,oil_transformer_1,,
+oil_12_transformer_1_101_4,Volve,transformer,15/9-F-12,1,101,4,development,5901.84,oil_transformer_1,,
+oil_12_transformer_1_202_4,Volve,transformer,15/9-F-12,1,202,4,development,5901.84,oil_transformer_1,,
+oil_12_transformer_1_303_4,Volve,transformer,15/9-F-12,1,303,4,development,5901.84,oil_transformer_1,,
+oil_12_transformer_1_101_5,Volve,transformer,15/9-F-12,1,101,5,development,5901.84,oil_transformer_1,,
+oil_12_transformer_1_202_5,Volve,transformer,15/9-F-12,1,202,5,development,5901.84,oil_transformer_1,,
+oil_12_transformer_1_303_5,Volve,transformer,15/9-F-12,1,303,5,development,5901.84,oil_transformer_1,,
+oil_14_transformer_1_101_1,Volve,transformer,15/9-F-14,1,101,1,development,5644.37,oil_transformer_1,,
+oil_14_transformer_1_202_1,Volve,transformer,15/9-F-14,1,202,1,development,5644.37,oil_transformer_1,,
+oil_14_transformer_1_303_1,Volve,transformer,15/9-F-14,1,303,1,development,5644.37,oil_transformer_1,,
+oil_14_transformer_1_101_2,Volve,transformer,15/9-F-14,1,101,2,development,5644.37,oil_transformer_1,,
+oil_14_transformer_1_202_2,Volve,transformer,15/9-F-14,1,202,2,development,5644.37,oil_transformer_1,,
+oil_14_transformer_1_303_2,Volve,transformer,15/9-F-14,1,303,2,development,5644.37,oil_transformer_1,,
+oil_14_transformer_1_101_3,Volve,transformer,15/9-F-14,1,101,3,development,5644.37,oil_transformer_1,,
+oil_14_transformer_1_202_3,Volve,transformer,15/9-F-14,1,202,3,development,5644.37,oil_transformer_1,,
+oil_14_transformer_1_303_3,Volve,transformer,15/9-F-14,1,303,3,development,5644.37,oil_transformer_1,,
+oil_14_transformer_1_101_4,Volve,transformer,15/9-F-14,1,101,4,development,5644.37,oil_transformer_1,,
+oil_14_transformer_1_202_4,Volve,transformer,15/9-F-14,1,202,4,development,5644.37,oil_transformer_1,,
+oil_14_transformer_1_303_4,Volve,transformer,15/9-F-14,1,303,4,development,5644.37,oil_transformer_1,,
+oil_14_transformer_1_101_5,Volve,transformer,15/9-F-14,1,101,5,development,5644.37,oil_transformer_1,,
+oil_14_transformer_1_202_5,Volve,transformer,15/9-F-14,1,202,5,development,5644.37,oil_transformer_1,,
+oil_14_transformer_1_303_5,Volve,transformer,15/9-F-14,1,303,5,development,5644.37,oil_transformer_1,,
+oil_1C_transformer_1_101_1,Volve,transformer,15/9-F-1 C,1,101,1,development,1549.81,oil_transformer_1,,
+oil_1C_transformer_1_202_1,Volve,transformer,15/9-F-1 C,1,202,1,development,1549.81,oil_transformer_1,,
+oil_1C_transformer_1_303_1,Volve,transformer,15/9-F-1 C,1,303,1,development,1549.81,oil_transformer_1,,
+oil_1C_transformer_1_101_2,Volve,transformer,15/9-F-1 C,1,101,2,development,1549.81,oil_transformer_1,,
+oil_1C_transformer_1_202_2,Volve,transformer,15/9-F-1 C,1,202,2,development,1549.81,oil_transformer_1,,
+oil_1C_transformer_1_303_2,Volve,transformer,15/9-F-1 C,1,303,2,development,1549.81,oil_transformer_1,,
+oil_1C_transformer_1_101_3,Volve,transformer,15/9-F-1 C,1,101,3,development,1549.81,oil_transformer_1,,
+oil_1C_transformer_1_202_3,Volve,transformer,15/9-F-1 C,1,202,3,development,1549.81,oil_transformer_1,,
+oil_1C_transformer_1_303_3,Volve,transformer,15/9-F-1 C,1,303,3,development,1549.81,oil_transformer_1,,
+oil_1C_transformer_1_101_4,Volve,transformer,15/9-F-1 C,1,101,4,development,1549.81,oil_transformer_1,,
+oil_1C_transformer_1_202_4,Volve,transformer,15/9-F-1 C,1,202,4,development,1549.81,oil_transformer_1,,
+oil_1C_transformer_1_303_4,Volve,transformer,15/9-F-1 C,1,303,4,development,1549.81,oil_transformer_1,,
+oil_1C_transformer_1_101_5,Volve,transformer,15/9-F-1 C,1,101,5,development,1549.81,oil_transformer_1,,
+oil_1C_transformer_1_202_5,Volve,transformer,15/9-F-1 C,1,202,5,development,1549.81,oil_transformer_1,,
+oil_1C_transformer_1_303_5,Volve,transformer,15/9-F-1 C,1,303,5,development,1549.81,oil_transformer_1,,
+oil_11_lstm_1_101_1,Volve,lstm,15/9-F-11,1,101,1,development,1362.32,oil_lstm_1,,
+oil_11_lstm_1_202_1,Volve,lstm,15/9-F-11,1,202,1,development,1362.32,oil_lstm_1,,
+oil_11_lstm_1_303_1,Volve,lstm,15/9-F-11,1,303,1,development,1362.32,oil_lstm_1,,
+oil_11_lstm_1_101_2,Volve,lstm,15/9-F-11,1,101,2,development,1362.32,oil_lstm_1,,
+oil_11_lstm_1_202_2,Volve,lstm,15/9-F-11,1,202,2,development,1362.32,oil_lstm_1,,
+oil_11_lstm_1_303_2,Volve,lstm,15/9-F-11,1,303,2,development,1362.32,oil_lstm_1,,
+oil_11_lstm_1_101_3,Volve,lstm,15/9-F-11,1,101,3,development,2064.61,oil_lstm_1,,
+oil_11_lstm_1_202_3,Volve,lstm,15/9-F-11,1,202,3,development,2064.61,oil_lstm_1,,
+oil_11_lstm_1_303_3,Volve,lstm,15/9-F-11,1,303,3,development,2064.61,oil_lstm_1,,
+oil_11_lstm_1_101_4,Volve,lstm,15/9-F-11,1,101,4,development,2064.61,oil_lstm_1,,
+oil_11_lstm_1_202_4,Volve,lstm,15/9-F-11,1,202,4,development,2064.61,oil_lstm_1,,
+oil_11_lstm_1_303_4,Volve,lstm,15/9-F-11,1,303,4,development,2064.61,oil_lstm_1,,
+oil_11_lstm_1_101_5,Volve,lstm,15/9-F-11,1,101,5,development,2064.61,oil_lstm_1,,
+oil_11_lstm_1_202_5,Volve,lstm,15/9-F-11,1,202,5,development,2064.61,oil_lstm_1,,
+oil_11_lstm_1_303_5,Volve,lstm,15/9-F-11,1,303,5,development,2064.61,oil_lstm_1,,
+oil_12_lstm_1_101_1,Volve,lstm,15/9-F-12,1,101,1,development,5901.84,oil_lstm_1,,
+oil_12_lstm_1_202_1,Volve,lstm,15/9-F-12,1,202,1,development,5901.84,oil_lstm_1,,
+oil_12_lstm_1_303_1,Volve,lstm,15/9-F-12,1,303,1,development,5901.84,oil_lstm_1,,
+oil_12_lstm_1_101_2,Volve,lstm,15/9-F-12,1,101,2,development,5901.84,oil_lstm_1,,
+oil_12_lstm_1_202_2,Volve,lstm,15/9-F-12,1,202,2,development,5901.84,oil_lstm_1,,
+oil_12_lstm_1_303_2,Volve,lstm,15/9-F-12,1,303,2,development,5901.84,oil_lstm_1,,
+oil_12_lstm_1_101_3,Volve,lstm,15/9-F-12,1,101,3,development,5901.84,oil_lstm_1,,
+oil_12_lstm_1_202_3,Volve,lstm,15/9-F-12,1,202,3,development,5901.84,oil_lstm_1,,
+oil_12_lstm_1_303_3,Volve,lstm,15/9-F-12,1,303,3,development,5901.84,oil_lstm_1,,
+oil_12_lstm_1_101_4,Volve,lstm,15/9-F-12,1,101,4,development,5901.84,oil_lstm_1,,
+oil_12_lstm_1_202_4,Volve,lstm,15/9-F-12,1,202,4,development,5901.84,oil_lstm_1,,
+oil_12_lstm_1_303_4,Volve,lstm,15/9-F-12,1,303,4,development,5901.84,oil_lstm_1,,
+oil_12_lstm_1_101_5,Volve,lstm,15/9-F-12,1,101,5,development,5901.84,oil_lstm_1,,
+oil_12_lstm_1_202_5,Volve,lstm,15/9-F-12,1,202,5,development,5901.84,oil_lstm_1,,
+oil_12_lstm_1_303_5,Volve,lstm,15/9-F-12,1,303,5,development,5901.84,oil_lstm_1,,
+oil_14_lstm_1_101_1,Volve,lstm,15/9-F-14,1,101,1,development,5644.37,oil_lstm_1,,
+oil_14_lstm_1_202_1,Volve,lstm,15/9-F-14,1,202,1,development,5644.37,oil_lstm_1,,
+oil_14_lstm_1_303_1,Volve,lstm,15/9-F-14,1,303,1,development,5644.37,oil_lstm_1,,
+oil_14_lstm_1_101_2,Volve,lstm,15/9-F-14,1,101,2,development,5644.37,oil_lstm_1,,
+oil_14_lstm_1_202_2,Volve,lstm,15/9-F-14,1,202,2,development,5644.37,oil_lstm_1,,
+oil_14_lstm_1_303_2,Volve,lstm,15/9-F-14,1,303,2,development,5644.37,oil_lstm_1,,
+oil_14_lstm_1_101_3,Volve,lstm,15/9-F-14,1,101,3,development,5644.37,oil_lstm_1,,
+oil_14_lstm_1_202_3,Volve,lstm,15/9-F-14,1,202,3,development,5644.37,oil_lstm_1,,
+oil_14_lstm_1_303_3,Volve,lstm,15/9-F-14,1,303,3,development,5644.37,oil_lstm_1,,
+oil_14_lstm_1_101_4,Volve,lstm,15/9-F-14,1,101,4,development,5644.37,oil_lstm_1,,
+oil_14_lstm_1_202_4,Volve,lstm,15/9-F-14,1,202,4,development,5644.37,oil_lstm_1,,
+oil_14_lstm_1_303_4,Volve,lstm,15/9-F-14,1,303,4,development,5644.37,oil_lstm_1,,
+oil_14_lstm_1_101_5,Volve,lstm,15/9-F-14,1,101,5,development,5644.37,oil_lstm_1,,
+oil_14_lstm_1_202_5,Volve,lstm,15/9-F-14,1,202,5,development,5644.37,oil_lstm_1,,
+oil_14_lstm_1_303_5,Volve,lstm,15/9-F-14,1,303,5,development,5644.37,oil_lstm_1,,
+oil_1C_lstm_1_101_1,Volve,lstm,15/9-F-1 C,1,101,1,development,1549.81,oil_lstm_1,,
+oil_1C_lstm_1_202_1,Volve,lstm,15/9-F-1 C,1,202,1,development,1549.81,oil_lstm_1,,
+oil_1C_lstm_1_303_1,Volve,lstm,15/9-F-1 C,1,303,1,development,1549.81,oil_lstm_1,,
+oil_1C_lstm_1_101_2,Volve,lstm,15/9-F-1 C,1,101,2,development,1549.81,oil_lstm_1,,
+oil_1C_lstm_1_202_2,Volve,lstm,15/9-F-1 C,1,202,2,development,1549.81,oil_lstm_1,,
+oil_1C_lstm_1_303_2,Volve,lstm,15/9-F-1 C,1,303,2,development,1549.81,oil_lstm_1,,
+oil_1C_lstm_1_101_3,Volve,lstm,15/9-F-1 C,1,101,3,development,1549.81,oil_lstm_1,,
+oil_1C_lstm_1_202_3,Volve,lstm,15/9-F-1 C,1,202,3,development,1549.81,oil_lstm_1,,
+oil_1C_lstm_1_303_3,Volve,lstm,15/9-F-1 C,1,303,3,development,1549.81,oil_lstm_1,,
+oil_1C_lstm_1_101_4,Volve,lstm,15/9-F-1 C,1,101,4,development,1549.81,oil_lstm_1,,
+oil_1C_lstm_1_202_4,Volve,lstm,15/9-F-1 C,1,202,4,development,1549.81,oil_lstm_1,,
+oil_1C_lstm_1_303_4,Volve,lstm,15/9-F-1 C,1,303,4,development,1549.81,oil_lstm_1,,
+oil_1C_lstm_1_101_5,Volve,lstm,15/9-F-1 C,1,101,5,development,1549.81,oil_lstm_1,,
+oil_1C_lstm_1_202_5,Volve,lstm,15/9-F-1 C,1,202,5,development,1549.81,oil_lstm_1,,
+oil_1C_lstm_1_303_5,Volve,lstm,15/9-F-1 C,1,303,5,development,1549.81,oil_lstm_1,,
+oil_11_xgboost_1_101_1,Volve,xgboost,15/9-F-11,1,101,1,development,1362.32,oil_xgboost_1,,
+oil_11_xgboost_1_202_1,Volve,xgboost,15/9-F-11,1,202,1,development,1362.32,oil_xgboost_1,,
+oil_11_xgboost_1_303_1,Volve,xgboost,15/9-F-11,1,303,1,development,1362.32,oil_xgboost_1,,
+oil_11_xgboost_1_101_2,Volve,xgboost,15/9-F-11,1,101,2,development,1362.32,oil_xgboost_1,,
+oil_11_xgboost_1_202_2,Volve,xgboost,15/9-F-11,1,202,2,development,1362.32,oil_xgboost_1,,
+oil_11_xgboost_1_303_2,Volve,xgboost,15/9-F-11,1,303,2,development,1362.32,oil_xgboost_1,,
+oil_11_xgboost_1_101_3,Volve,xgboost,15/9-F-11,1,101,3,development,2064.61,oil_xgboost_1,,
+oil_11_xgboost_1_202_3,Volve,xgboost,15/9-F-11,1,202,3,development,2064.61,oil_xgboost_1,,
+oil_11_xgboost_1_303_3,Volve,xgboost,15/9-F-11,1,303,3,development,2064.61,oil_xgboost_1,,
+oil_11_xgboost_1_101_4,Volve,xgboost,15/9-F-11,1,101,4,development,2064.61,oil_xgboost_1,,
+oil_11_xgboost_1_202_4,Volve,xgboost,15/9-F-11,1,202,4,development,2064.61,oil_xgboost_1,,
+oil_11_xgboost_1_303_4,Volve,xgboost,15/9-F-11,1,303,4,development,2064.61,oil_xgboost_1,,
+oil_11_xgboost_1_101_5,Volve,xgboost,15/9-F-11,1,101,5,development,2064.61,oil_xgboost_1,,
+oil_11_xgboost_1_202_5,Volve,xgboost,15/9-F-11,1,202,5,development,2064.61,oil_xgboost_1,,
+oil_11_xgboost_1_303_5,Volve,xgboost,15/9-F-11,1,303,5,development,2064.61,oil_xgboost_1,,
+oil_12_xgboost_1_101_1,Volve,xgboost,15/9-F-12,1,101,1,development,5901.84,oil_xgboost_1,,
+oil_12_xgboost_1_202_1,Volve,xgboost,15/9-F-12,1,202,1,development,5901.84,oil_xgboost_1,,
+oil_12_xgboost_1_303_1,Volve,xgboost,15/9-F-12,1,303,1,development,5901.84,oil_xgboost_1,,
+oil_12_xgboost_1_101_2,Volve,xgboost,15/9-F-12,1,101,2,development,5901.84,oil_xgboost_1,,
+oil_12_xgboost_1_202_2,Volve,xgboost,15/9-F-12,1,202,2,development,5901.84,oil_xgboost_1,,
+oil_12_xgboost_1_303_2,Volve,xgboost,15/9-F-12,1,303,2,development,5901.84,oil_xgboost_1,,
+oil_12_xgboost_1_101_3,Volve,xgboost,15/9-F-12,1,101,3,development,5901.84,oil_xgboost_1,,
+oil_12_xgboost_1_202_3,Volve,xgboost,15/9-F-12,1,202,3,development,5901.84,oil_xgboost_1,,
+oil_12_xgboost_1_303_3,Volve,xgboost,15/9-F-12,1,303,3,development,5901.84,oil_xgboost_1,,
+oil_12_xgboost_1_101_4,Volve,xgboost,15/9-F-12,1,101,4,development,5901.84,oil_xgboost_1,,
+oil_12_xgboost_1_202_4,Volve,xgboost,15/9-F-12,1,202,4,development,5901.84,oil_xgboost_1,,
+oil_12_xgboost_1_303_4,Volve,xgboost,15/9-F-12,1,303,4,development,5901.84,oil_xgboost_1,,
+oil_12_xgboost_1_101_5,Volve,xgboost,15/9-F-12,1,101,5,development,5901.84,oil_xgboost_1,,
+oil_12_xgboost_1_202_5,Volve,xgboost,15/9-F-12,1,202,5,development,5901.84,oil_xgboost_1,,
+oil_12_xgboost_1_303_5,Volve,xgboost,15/9-F-12,1,303,5,development,5901.84,oil_xgboost_1,,
+oil_14_xgboost_1_101_1,Volve,xgboost,15/9-F-14,1,101,1,development,5644.37,oil_xgboost_1,,
+oil_14_xgboost_1_202_1,Volve,xgboost,15/9-F-14,1,202,1,development,5644.37,oil_xgboost_1,,
+oil_14_xgboost_1_303_1,Volve,xgboost,15/9-F-14,1,303,1,development,5644.37,oil_xgboost_1,,
+oil_14_xgboost_1_101_2,Volve,xgboost,15/9-F-14,1,101,2,development,5644.37,oil_xgboost_1,,
+oil_14_xgboost_1_202_2,Volve,xgboost,15/9-F-14,1,202,2,development,5644.37,oil_xgboost_1,,
+oil_14_xgboost_1_303_2,Volve,xgboost,15/9-F-14,1,303,2,development,5644.37,oil_xgboost_1,,
+oil_14_xgboost_1_101_3,Volve,xgboost,15/9-F-14,1,101,3,development,5644.37,oil_xgboost_1,,
+oil_14_xgboost_1_202_3,Volve,xgboost,15/9-F-14,1,202,3,development,5644.37,oil_xgboost_1,,
+oil_14_xgboost_1_303_3,Volve,xgboost,15/9-F-14,1,303,3,development,5644.37,oil_xgboost_1,,
+oil_14_xgboost_1_101_4,Volve,xgboost,15/9-F-14,1,101,4,development,5644.37,oil_xgboost_1,,
+oil_14_xgboost_1_202_4,Volve,xgboost,15/9-F-14,1,202,4,development,5644.37,oil_xgboost_1,,
+oil_14_xgboost_1_303_4,Volve,xgboost,15/9-F-14,1,303,4,development,5644.37,oil_xgboost_1,,
+oil_14_xgboost_1_101_5,Volve,xgboost,15/9-F-14,1,101,5,development,5644.37,oil_xgboost_1,,
+oil_14_xgboost_1_202_5,Volve,xgboost,15/9-F-14,1,202,5,development,5644.37,oil_xgboost_1,,
+oil_14_xgboost_1_303_5,Volve,xgboost,15/9-F-14,1,303,5,development,5644.37,oil_xgboost_1,,
+oil_1C_xgboost_1_101_1,Volve,xgboost,15/9-F-1 C,1,101,1,development,1549.81,oil_xgboost_1,,
+oil_1C_xgboost_1_202_1,Volve,xgboost,15/9-F-1 C,1,202,1,development,1549.81,oil_xgboost_1,,
+oil_1C_xgboost_1_303_1,Volve,xgboost,15/9-F-1 C,1,303,1,development,1549.81,oil_xgboost_1,,
+oil_1C_xgboost_1_101_2,Volve,xgboost,15/9-F-1 C,1,101,2,development,1549.81,oil_xgboost_1,,
+oil_1C_xgboost_1_202_2,Volve,xgboost,15/9-F-1 C,1,202,2,development,1549.81,oil_xgboost_1,,
+oil_1C_xgboost_1_303_2,Volve,xgboost,15/9-F-1 C,1,303,2,development,1549.81,oil_xgboost_1,,
+oil_1C_xgboost_1_101_3,Volve,xgboost,15/9-F-1 C,1,101,3,development,1549.81,oil_xgboost_1,,
+oil_1C_xgboost_1_202_3,Volve,xgboost,15/9-F-1 C,1,202,3,development,1549.81,oil_xgboost_1,,
+oil_1C_xgboost_1_303_3,Volve,xgboost,15/9-F-1 C,1,303,3,development,1549.81,oil_xgboost_1,,
+oil_1C_xgboost_1_101_4,Volve,xgboost,15/9-F-1 C,1,101,4,development,1549.81,oil_xgboost_1,,
+oil_1C_xgboost_1_202_4,Volve,xgboost,15/9-F-1 C,1,202,4,development,1549.81,oil_xgboost_1,,
+oil_1C_xgboost_1_303_4,Volve,xgboost,15/9-F-1 C,1,303,4,development,1549.81,oil_xgboost_1,,
+oil_1C_xgboost_1_101_5,Volve,xgboost,15/9-F-1 C,1,101,5,development,1549.81,oil_xgboost_1,,
+oil_1C_xgboost_1_202_5,Volve,xgboost,15/9-F-1 C,1,202,5,development,1549.81,oil_xgboost_1,,
+oil_1C_xgboost_1_303_5,Volve,xgboost,15/9-F-1 C,1,303,5,development,1549.81,oil_xgboost_1,,
+oil_11_transformer_7_101_1,Volve,transformer,15/9-F-11,7,101,1,development,1362.32,oil_transformer_7,,
+oil_11_transformer_7_202_1,Volve,transformer,15/9-F-11,7,202,1,development,1362.32,oil_transformer_7,,
+oil_11_transformer_7_303_1,Volve,transformer,15/9-F-11,7,303,1,development,1362.32,oil_transformer_7,,
+oil_11_transformer_7_101_2,Volve,transformer,15/9-F-11,7,101,2,development,1362.32,oil_transformer_7,,
+oil_11_transformer_7_202_2,Volve,transformer,15/9-F-11,7,202,2,development,1362.32,oil_transformer_7,,
+oil_11_transformer_7_303_2,Volve,transformer,15/9-F-11,7,303,2,development,1362.32,oil_transformer_7,,
+oil_11_transformer_7_101_3,Volve,transformer,15/9-F-11,7,101,3,development,2064.61,oil_transformer_7,,
+oil_11_transformer_7_202_3,Volve,transformer,15/9-F-11,7,202,3,development,2064.61,oil_transformer_7,,
+oil_11_transformer_7_303_3,Volve,transformer,15/9-F-11,7,303,3,development,2064.61,oil_transformer_7,,
+oil_11_transformer_7_101_4,Volve,transformer,15/9-F-11,7,101,4,development,2064.61,oil_transformer_7,,
+oil_11_transformer_7_202_4,Volve,transformer,15/9-F-11,7,202,4,development,2064.61,oil_transformer_7,,
+oil_11_transformer_7_303_4,Volve,transformer,15/9-F-11,7,303,4,development,2064.61,oil_transformer_7,,
+oil_11_transformer_7_101_5,Volve,transformer,15/9-F-11,7,101,5,development,2064.61,oil_transformer_7,,
+oil_11_transformer_7_202_5,Volve,transformer,15/9-F-11,7,202,5,development,2064.61,oil_transformer_7,,
+oil_11_transformer_7_303_5,Volve,transformer,15/9-F-11,7,303,5,development,2064.61,oil_transformer_7,,
+oil_12_transformer_7_101_1,Volve,transformer,15/9-F-12,7,101,1,development,5901.84,oil_transformer_7,,
+oil_12_transformer_7_202_1,Volve,transformer,15/9-F-12,7,202,1,development,5901.84,oil_transformer_7,,
+oil_12_transformer_7_303_1,Volve,transformer,15/9-F-12,7,303,1,development,5901.84,oil_transformer_7,,
+oil_12_transformer_7_101_2,Volve,transformer,15/9-F-12,7,101,2,development,5901.84,oil_transformer_7,,
+oil_12_transformer_7_202_2,Volve,transformer,15/9-F-12,7,202,2,development,5901.84,oil_transformer_7,,
+oil_12_transformer_7_303_2,Volve,transformer,15/9-F-12,7,303,2,development,5901.84,oil_transformer_7,,
+oil_12_transformer_7_101_3,Volve,transformer,15/9-F-12,7,101,3,development,5901.84,oil_transformer_7,,
+oil_12_transformer_7_202_3,Volve,transformer,15/9-F-12,7,202,3,development,5901.84,oil_transformer_7,,
+oil_12_transformer_7_303_3,Volve,transformer,15/9-F-12,7,303,3,development,5901.84,oil_transformer_7,,
+oil_12_transformer_7_101_4,Volve,transformer,15/9-F-12,7,101,4,development,5901.84,oil_transformer_7,,
+oil_12_transformer_7_202_4,Volve,transformer,15/9-F-12,7,202,4,development,5901.84,oil_transformer_7,,
+oil_12_transformer_7_303_4,Volve,transformer,15/9-F-12,7,303,4,development,5901.84,oil_transformer_7,,
+oil_12_transformer_7_101_5,Volve,transformer,15/9-F-12,7,101,5,development,5901.84,oil_transformer_7,,
+oil_12_transformer_7_202_5,Volve,transformer,15/9-F-12,7,202,5,development,5901.84,oil_transformer_7,,
+oil_12_transformer_7_303_5,Volve,transformer,15/9-F-12,7,303,5,development,5901.84,oil_transformer_7,,
+oil_14_transformer_7_101_1,Volve,transformer,15/9-F-14,7,101,1,development,5644.37,oil_transformer_7,,
+oil_14_transformer_7_202_1,Volve,transformer,15/9-F-14,7,202,1,development,5644.37,oil_transformer_7,,
+oil_14_transformer_7_303_1,Volve,transformer,15/9-F-14,7,303,1,development,5644.37,oil_transformer_7,,
+oil_14_transformer_7_101_2,Volve,transformer,15/9-F-14,7,101,2,development,5644.37,oil_transformer_7,,
+oil_14_transformer_7_202_2,Volve,transformer,15/9-F-14,7,202,2,development,5644.37,oil_transformer_7,,
+oil_14_transformer_7_303_2,Volve,transformer,15/9-F-14,7,303,2,development,5644.37,oil_transformer_7,,
+oil_14_transformer_7_101_3,Volve,transformer,15/9-F-14,7,101,3,development,5644.37,oil_transformer_7,,
+oil_14_transformer_7_202_3,Volve,transformer,15/9-F-14,7,202,3,development,5644.37,oil_transformer_7,,
+oil_14_transformer_7_303_3,Volve,transformer,15/9-F-14,7,303,3,development,5644.37,oil_transformer_7,,
+oil_14_transformer_7_101_4,Volve,transformer,15/9-F-14,7,101,4,development,5644.37,oil_transformer_7,,
+oil_14_transformer_7_202_4,Volve,transformer,15/9-F-14,7,202,4,development,5644.37,oil_transformer_7,,
+oil_14_transformer_7_303_4,Volve,transformer,15/9-F-14,7,303,4,development,5644.37,oil_transformer_7,,
+oil_14_transformer_7_101_5,Volve,transformer,15/9-F-14,7,101,5,development,5644.37,oil_transformer_7,,
+oil_14_transformer_7_202_5,Volve,transformer,15/9-F-14,7,202,5,development,5644.37,oil_transformer_7,,
+oil_14_transformer_7_303_5,Volve,transformer,15/9-F-14,7,303,5,development,5644.37,oil_transformer_7,,
+oil_1C_transformer_7_101_1,Volve,transformer,15/9-F-1 C,7,101,1,development,1549.81,oil_transformer_7,,
+oil_1C_transformer_7_202_1,Volve,transformer,15/9-F-1 C,7,202,1,development,1549.81,oil_transformer_7,,
+oil_1C_transformer_7_303_1,Volve,transformer,15/9-F-1 C,7,303,1,development,1549.81,oil_transformer_7,,
+oil_1C_transformer_7_101_2,Volve,transformer,15/9-F-1 C,7,101,2,development,1549.81,oil_transformer_7,,
+oil_1C_transformer_7_202_2,Volve,transformer,15/9-F-1 C,7,202,2,development,1549.81,oil_transformer_7,,
+oil_1C_transformer_7_303_2,Volve,transformer,15/9-F-1 C,7,303,2,development,1549.81,oil_transformer_7,,
+oil_1C_transformer_7_101_3,Volve,transformer,15/9-F-1 C,7,101,3,development,1549.81,oil_transformer_7,,
+oil_1C_transformer_7_202_3,Volve,transformer,15/9-F-1 C,7,202,3,development,1549.81,oil_transformer_7,,
+oil_1C_transformer_7_303_3,Volve,transformer,15/9-F-1 C,7,303,3,development,1549.81,oil_transformer_7,,
+oil_1C_transformer_7_101_4,Volve,transformer,15/9-F-1 C,7,101,4,development,1549.81,oil_transformer_7,,
+oil_1C_transformer_7_202_4,Volve,transformer,15/9-F-1 C,7,202,4,development,1549.81,oil_transformer_7,,
+oil_1C_transformer_7_303_4,Volve,transformer,15/9-F-1 C,7,303,4,development,1549.81,oil_transformer_7,,
+oil_1C_transformer_7_101_5,Volve,transformer,15/9-F-1 C,7,101,5,development,1549.81,oil_transformer_7,,
+oil_1C_transformer_7_202_5,Volve,transformer,15/9-F-1 C,7,202,5,development,1549.81,oil_transformer_7,,
+oil_1C_transformer_7_303_5,Volve,transformer,15/9-F-1 C,7,303,5,development,1549.81,oil_transformer_7,,
+oil_11_lstm_7_101_1,Volve,lstm,15/9-F-11,7,101,1,development,1362.32,oil_lstm_7,,
+oil_11_lstm_7_202_1,Volve,lstm,15/9-F-11,7,202,1,development,1362.32,oil_lstm_7,,
+oil_11_lstm_7_303_1,Volve,lstm,15/9-F-11,7,303,1,development,1362.32,oil_lstm_7,,
+oil_11_lstm_7_101_2,Volve,lstm,15/9-F-11,7,101,2,development,1362.32,oil_lstm_7,,
+oil_11_lstm_7_202_2,Volve,lstm,15/9-F-11,7,202,2,development,1362.32,oil_lstm_7,,
+oil_11_lstm_7_303_2,Volve,lstm,15/9-F-11,7,303,2,development,1362.32,oil_lstm_7,,
+oil_11_lstm_7_101_3,Volve,lstm,15/9-F-11,7,101,3,development,2064.61,oil_lstm_7,,
+oil_11_lstm_7_202_3,Volve,lstm,15/9-F-11,7,202,3,development,2064.61,oil_lstm_7,,
+oil_11_lstm_7_303_3,Volve,lstm,15/9-F-11,7,303,3,development,2064.61,oil_lstm_7,,
+oil_11_lstm_7_101_4,Volve,lstm,15/9-F-11,7,101,4,development,2064.61,oil_lstm_7,,
+oil_11_lstm_7_202_4,Volve,lstm,15/9-F-11,7,202,4,development,2064.61,oil_lstm_7,,
+oil_11_lstm_7_303_4,Volve,lstm,15/9-F-11,7,303,4,development,2064.61,oil_lstm_7,,
+oil_11_lstm_7_101_5,Volve,lstm,15/9-F-11,7,101,5,development,2064.61,oil_lstm_7,,
+oil_11_lstm_7_202_5,Volve,lstm,15/9-F-11,7,202,5,development,2064.61,oil_lstm_7,,
+oil_11_lstm_7_303_5,Volve,lstm,15/9-F-11,7,303,5,development,2064.61,oil_lstm_7,,
+oil_12_lstm_7_101_1,Volve,lstm,15/9-F-12,7,101,1,development,5901.84,oil_lstm_7,,
+oil_12_lstm_7_202_1,Volve,lstm,15/9-F-12,7,202,1,development,5901.84,oil_lstm_7,,
+oil_12_lstm_7_303_1,Volve,lstm,15/9-F-12,7,303,1,development,5901.84,oil_lstm_7,,
+oil_12_lstm_7_101_2,Volve,lstm,15/9-F-12,7,101,2,development,5901.84,oil_lstm_7,,
+oil_12_lstm_7_202_2,Volve,lstm,15/9-F-12,7,202,2,development,5901.84,oil_lstm_7,,
+oil_12_lstm_7_303_2,Volve,lstm,15/9-F-12,7,303,2,development,5901.84,oil_lstm_7,,
+oil_12_lstm_7_101_3,Volve,lstm,15/9-F-12,7,101,3,development,5901.84,oil_lstm_7,,
+oil_12_lstm_7_202_3,Volve,lstm,15/9-F-12,7,202,3,development,5901.84,oil_lstm_7,,
+oil_12_lstm_7_303_3,Volve,lstm,15/9-F-12,7,303,3,development,5901.84,oil_lstm_7,,
+oil_12_lstm_7_101_4,Volve,lstm,15/9-F-12,7,101,4,development,5901.84,oil_lstm_7,,
+oil_12_lstm_7_202_4,Volve,lstm,15/9-F-12,7,202,4,development,5901.84,oil_lstm_7,,
+oil_12_lstm_7_303_4,Volve,lstm,15/9-F-12,7,303,4,development,5901.84,oil_lstm_7,,
+oil_12_lstm_7_101_5,Volve,lstm,15/9-F-12,7,101,5,development,5901.84,oil_lstm_7,,
+oil_12_lstm_7_202_5,Volve,lstm,15/9-F-12,7,202,5,development,5901.84,oil_lstm_7,,
+oil_12_lstm_7_303_5,Volve,lstm,15/9-F-12,7,303,5,development,5901.84,oil_lstm_7,,
+oil_14_lstm_7_101_1,Volve,lstm,15/9-F-14,7,101,1,development,5644.37,oil_lstm_7,,
+oil_14_lstm_7_202_1,Volve,lstm,15/9-F-14,7,202,1,development,5644.37,oil_lstm_7,,
+oil_14_lstm_7_303_1,Volve,lstm,15/9-F-14,7,303,1,development,5644.37,oil_lstm_7,,
+oil_14_lstm_7_101_2,Volve,lstm,15/9-F-14,7,101,2,development,5644.37,oil_lstm_7,,
+oil_14_lstm_7_202_2,Volve,lstm,15/9-F-14,7,202,2,development,5644.37,oil_lstm_7,,
+oil_14_lstm_7_303_2,Volve,lstm,15/9-F-14,7,303,2,development,5644.37,oil_lstm_7,,
+oil_14_lstm_7_101_3,Volve,lstm,15/9-F-14,7,101,3,development,5644.37,oil_lstm_7,,
+oil_14_lstm_7_202_3,Volve,lstm,15/9-F-14,7,202,3,development,5644.37,oil_lstm_7,,
+oil_14_lstm_7_303_3,Volve,lstm,15/9-F-14,7,303,3,development,5644.37,oil_lstm_7,,
+oil_14_lstm_7_101_4,Volve,lstm,15/9-F-14,7,101,4,development,5644.37,oil_lstm_7,,
+oil_14_lstm_7_202_4,Volve,lstm,15/9-F-14,7,202,4,development,5644.37,oil_lstm_7,,
+oil_14_lstm_7_303_4,Volve,lstm,15/9-F-14,7,303,4,development,5644.37,oil_lstm_7,,
+oil_14_lstm_7_101_5,Volve,lstm,15/9-F-14,7,101,5,development,5644.37,oil_lstm_7,,
+oil_14_lstm_7_202_5,Volve,lstm,15/9-F-14,7,202,5,development,5644.37,oil_lstm_7,,
+oil_14_lstm_7_303_5,Volve,lstm,15/9-F-14,7,303,5,development,5644.37,oil_lstm_7,,
+oil_1C_lstm_7_101_1,Volve,lstm,15/9-F-1 C,7,101,1,development,1549.81,oil_lstm_7,,
+oil_1C_lstm_7_202_1,Volve,lstm,15/9-F-1 C,7,202,1,development,1549.81,oil_lstm_7,,
+oil_1C_lstm_7_303_1,Volve,lstm,15/9-F-1 C,7,303,1,development,1549.81,oil_lstm_7,,
+oil_1C_lstm_7_101_2,Volve,lstm,15/9-F-1 C,7,101,2,development,1549.81,oil_lstm_7,,
+oil_1C_lstm_7_202_2,Volve,lstm,15/9-F-1 C,7,202,2,development,1549.81,oil_lstm_7,,
+oil_1C_lstm_7_303_2,Volve,lstm,15/9-F-1 C,7,303,2,development,1549.81,oil_lstm_7,,
+oil_1C_lstm_7_101_3,Volve,lstm,15/9-F-1 C,7,101,3,development,1549.81,oil_lstm_7,,
+oil_1C_lstm_7_202_3,Volve,lstm,15/9-F-1 C,7,202,3,development,1549.81,oil_lstm_7,,
+oil_1C_lstm_7_303_3,Volve,lstm,15/9-F-1 C,7,303,3,development,1549.81,oil_lstm_7,,
+oil_1C_lstm_7_101_4,Volve,lstm,15/9-F-1 C,7,101,4,development,1549.81,oil_lstm_7,,
+oil_1C_lstm_7_202_4,Volve,lstm,15/9-F-1 C,7,202,4,development,1549.81,oil_lstm_7,,
+oil_1C_lstm_7_303_4,Volve,lstm,15/9-F-1 C,7,303,4,development,1549.81,oil_lstm_7,,
+oil_1C_lstm_7_101_5,Volve,lstm,15/9-F-1 C,7,101,5,development,1549.81,oil_lstm_7,,
+oil_1C_lstm_7_202_5,Volve,lstm,15/9-F-1 C,7,202,5,development,1549.81,oil_lstm_7,,
+oil_1C_lstm_7_303_5,Volve,lstm,15/9-F-1 C,7,303,5,development,1549.81,oil_lstm_7,,
+oil_11_xgboost_7_101_1,Volve,xgboost,15/9-F-11,7,101,1,development,1362.32,oil_xgboost_7,,
+oil_11_xgboost_7_202_1,Volve,xgboost,15/9-F-11,7,202,1,development,1362.32,oil_xgboost_7,,
+oil_11_xgboost_7_303_1,Volve,xgboost,15/9-F-11,7,303,1,development,1362.32,oil_xgboost_7,,
+oil_11_xgboost_7_101_2,Volve,xgboost,15/9-F-11,7,101,2,development,1362.32,oil_xgboost_7,,
+oil_11_xgboost_7_202_2,Volve,xgboost,15/9-F-11,7,202,2,development,1362.32,oil_xgboost_7,,
+oil_11_xgboost_7_303_2,Volve,xgboost,15/9-F-11,7,303,2,development,1362.32,oil_xgboost_7,,
+oil_11_xgboost_7_101_3,Volve,xgboost,15/9-F-11,7,101,3,development,2064.61,oil_xgboost_7,,
+oil_11_xgboost_7_202_3,Volve,xgboost,15/9-F-11,7,202,3,development,2064.61,oil_xgboost_7,,
+oil_11_xgboost_7_303_3,Volve,xgboost,15/9-F-11,7,303,3,development,2064.61,oil_xgboost_7,,
+oil_11_xgboost_7_101_4,Volve,xgboost,15/9-F-11,7,101,4,development,2064.61,oil_xgboost_7,,
+oil_11_xgboost_7_202_4,Volve,xgboost,15/9-F-11,7,202,4,development,2064.61,oil_xgboost_7,,
+oil_11_xgboost_7_303_4,Volve,xgboost,15/9-F-11,7,303,4,development,2064.61,oil_xgboost_7,,
+oil_11_xgboost_7_101_5,Volve,xgboost,15/9-F-11,7,101,5,development,2064.61,oil_xgboost_7,,
+oil_11_xgboost_7_202_5,Volve,xgboost,15/9-F-11,7,202,5,development,2064.61,oil_xgboost_7,,
+oil_11_xgboost_7_303_5,Volve,xgboost,15/9-F-11,7,303,5,development,2064.61,oil_xgboost_7,,
+oil_12_xgboost_7_101_1,Volve,xgboost,15/9-F-12,7,101,1,development,5901.84,oil_xgboost_7,,
+oil_12_xgboost_7_202_1,Volve,xgboost,15/9-F-12,7,202,1,development,5901.84,oil_xgboost_7,,
+oil_12_xgboost_7_303_1,Volve,xgboost,15/9-F-12,7,303,1,development,5901.84,oil_xgboost_7,,
+oil_12_xgboost_7_101_2,Volve,xgboost,15/9-F-12,7,101,2,development,5901.84,oil_xgboost_7,,
+oil_12_xgboost_7_202_2,Volve,xgboost,15/9-F-12,7,202,2,development,5901.84,oil_xgboost_7,,
+oil_12_xgboost_7_303_2,Volve,xgboost,15/9-F-12,7,303,2,development,5901.84,oil_xgboost_7,,
+oil_12_xgboost_7_101_3,Volve,xgboost,15/9-F-12,7,101,3,development,5901.84,oil_xgboost_7,,
+oil_12_xgboost_7_202_3,Volve,xgboost,15/9-F-12,7,202,3,development,5901.84,oil_xgboost_7,,
+oil_12_xgboost_7_303_3,Volve,xgboost,15/9-F-12,7,303,3,development,5901.84,oil_xgboost_7,,
+oil_12_xgboost_7_101_4,Volve,xgboost,15/9-F-12,7,101,4,development,5901.84,oil_xgboost_7,,
+oil_12_xgboost_7_202_4,Volve,xgboost,15/9-F-12,7,202,4,development,5901.84,oil_xgboost_7,,
+oil_12_xgboost_7_303_4,Volve,xgboost,15/9-F-12,7,303,4,development,5901.84,oil_xgboost_7,,
+oil_12_xgboost_7_101_5,Volve,xgboost,15/9-F-12,7,101,5,development,5901.84,oil_xgboost_7,,
+oil_12_xgboost_7_202_5,Volve,xgboost,15/9-F-12,7,202,5,development,5901.84,oil_xgboost_7,,
+oil_12_xgboost_7_303_5,Volve,xgboost,15/9-F-12,7,303,5,development,5901.84,oil_xgboost_7,,
+oil_14_xgboost_7_101_1,Volve,xgboost,15/9-F-14,7,101,1,development,5644.37,oil_xgboost_7,,
+oil_14_xgboost_7_202_1,Volve,xgboost,15/9-F-14,7,202,1,development,5644.37,oil_xgboost_7,,
+oil_14_xgboost_7_303_1,Volve,xgboost,15/9-F-14,7,303,1,development,5644.37,oil_xgboost_7,,
+oil_14_xgboost_7_101_2,Volve,xgboost,15/9-F-14,7,101,2,development,5644.37,oil_xgboost_7,,
+oil_14_xgboost_7_202_2,Volve,xgboost,15/9-F-14,7,202,2,development,5644.37,oil_xgboost_7,,
+oil_14_xgboost_7_303_2,Volve,xgboost,15/9-F-14,7,303,2,development,5644.37,oil_xgboost_7,,
+oil_14_xgboost_7_101_3,Volve,xgboost,15/9-F-14,7,101,3,development,5644.37,oil_xgboost_7,,
+oil_14_xgboost_7_202_3,Volve,xgboost,15/9-F-14,7,202,3,development,5644.37,oil_xgboost_7,,
+oil_14_xgboost_7_303_3,Volve,xgboost,15/9-F-14,7,303,3,development,5644.37,oil_xgboost_7,,
+oil_14_xgboost_7_101_4,Volve,xgboost,15/9-F-14,7,101,4,development,5644.37,oil_xgboost_7,,
+oil_14_xgboost_7_202_4,Volve,xgboost,15/9-F-14,7,202,4,development,5644.37,oil_xgboost_7,,
+oil_14_xgboost_7_303_4,Volve,xgboost,15/9-F-14,7,303,4,development,5644.37,oil_xgboost_7,,
+oil_14_xgboost_7_101_5,Volve,xgboost,15/9-F-14,7,101,5,development,5644.37,oil_xgboost_7,,
+oil_14_xgboost_7_202_5,Volve,xgboost,15/9-F-14,7,202,5,development,5644.37,oil_xgboost_7,,
+oil_14_xgboost_7_303_5,Volve,xgboost,15/9-F-14,7,303,5,development,5644.37,oil_xgboost_7,,
+oil_1C_xgboost_7_101_1,Volve,xgboost,15/9-F-1 C,7,101,1,development,1549.81,oil_xgboost_7,,
+oil_1C_xgboost_7_202_1,Volve,xgboost,15/9-F-1 C,7,202,1,development,1549.81,oil_xgboost_7,,
+oil_1C_xgboost_7_303_1,Volve,xgboost,15/9-F-1 C,7,303,1,development,1549.81,oil_xgboost_7,,
+oil_1C_xgboost_7_101_2,Volve,xgboost,15/9-F-1 C,7,101,2,development,1549.81,oil_xgboost_7,,
+oil_1C_xgboost_7_202_2,Volve,xgboost,15/9-F-1 C,7,202,2,development,1549.81,oil_xgboost_7,,
+oil_1C_xgboost_7_303_2,Volve,xgboost,15/9-F-1 C,7,303,2,development,1549.81,oil_xgboost_7,,
+oil_1C_xgboost_7_101_3,Volve,xgboost,15/9-F-1 C,7,101,3,development,1549.81,oil_xgboost_7,,
+oil_1C_xgboost_7_202_3,Volve,xgboost,15/9-F-1 C,7,202,3,development,1549.81,oil_xgboost_7,,
+oil_1C_xgboost_7_303_3,Volve,xgboost,15/9-F-1 C,7,303,3,development,1549.81,oil_xgboost_7,,
+oil_1C_xgboost_7_101_4,Volve,xgboost,15/9-F-1 C,7,101,4,development,1549.81,oil_xgboost_7,,
+oil_1C_xgboost_7_202_4,Volve,xgboost,15/9-F-1 C,7,202,4,development,1549.81,oil_xgboost_7,,
+oil_1C_xgboost_7_303_4,Volve,xgboost,15/9-F-1 C,7,303,4,development,1549.81,oil_xgboost_7,,
+oil_1C_xgboost_7_101_5,Volve,xgboost,15/9-F-1 C,7,101,5,development,1549.81,oil_xgboost_7,,
+oil_1C_xgboost_7_202_5,Volve,xgboost,15/9-F-1 C,7,202,5,development,1549.81,oil_xgboost_7,,
+oil_1C_xgboost_7_303_5,Volve,xgboost,15/9-F-1 C,7,303,5,development,1549.81,oil_xgboost_7,,
+oil_11_transformer_14_101_1,Volve,transformer,15/9-F-11,14,101,1,development,1362.32,oil_transformer_14,,
+oil_11_transformer_14_202_1,Volve,transformer,15/9-F-11,14,202,1,development,1362.32,oil_transformer_14,,
+oil_11_transformer_14_303_1,Volve,transformer,15/9-F-11,14,303,1,development,1362.32,oil_transformer_14,,
+oil_11_transformer_14_101_2,Volve,transformer,15/9-F-11,14,101,2,development,1362.32,oil_transformer_14,,
+oil_11_transformer_14_202_2,Volve,transformer,15/9-F-11,14,202,2,development,1362.32,oil_transformer_14,,
+oil_11_transformer_14_303_2,Volve,transformer,15/9-F-11,14,303,2,development,1362.32,oil_transformer_14,,
+oil_11_transformer_14_101_3,Volve,transformer,15/9-F-11,14,101,3,development,2064.61,oil_transformer_14,,
+oil_11_transformer_14_202_3,Volve,transformer,15/9-F-11,14,202,3,development,2064.61,oil_transformer_14,,
+oil_11_transformer_14_303_3,Volve,transformer,15/9-F-11,14,303,3,development,2064.61,oil_transformer_14,,
+oil_11_transformer_14_101_4,Volve,transformer,15/9-F-11,14,101,4,development,2064.61,oil_transformer_14,,
+oil_11_transformer_14_202_4,Volve,transformer,15/9-F-11,14,202,4,development,2064.61,oil_transformer_14,,
+oil_11_transformer_14_303_4,Volve,transformer,15/9-F-11,14,303,4,development,2064.61,oil_transformer_14,,
+oil_11_transformer_14_101_5,Volve,transformer,15/9-F-11,14,101,5,development,2064.61,oil_transformer_14,,
+oil_11_transformer_14_202_5,Volve,transformer,15/9-F-11,14,202,5,development,2064.61,oil_transformer_14,,
+oil_11_transformer_14_303_5,Volve,transformer,15/9-F-11,14,303,5,development,2064.61,oil_transformer_14,,
+oil_12_transformer_14_101_1,Volve,transformer,15/9-F-12,14,101,1,development,5901.84,oil_transformer_14,,
+oil_12_transformer_14_202_1,Volve,transformer,15/9-F-12,14,202,1,development,5901.84,oil_transformer_14,,
+oil_12_transformer_14_303_1,Volve,transformer,15/9-F-12,14,303,1,development,5901.84,oil_transformer_14,,
+oil_12_transformer_14_101_2,Volve,transformer,15/9-F-12,14,101,2,development,5901.84,oil_transformer_14,,
+oil_12_transformer_14_202_2,Volve,transformer,15/9-F-12,14,202,2,development,5901.84,oil_transformer_14,,
+oil_12_transformer_14_303_2,Volve,transformer,15/9-F-12,14,303,2,development,5901.84,oil_transformer_14,,
+oil_12_transformer_14_101_3,Volve,transformer,15/9-F-12,14,101,3,development,5901.84,oil_transformer_14,,
+oil_12_transformer_14_202_3,Volve,transformer,15/9-F-12,14,202,3,development,5901.84,oil_transformer_14,,
+oil_12_transformer_14_303_3,Volve,transformer,15/9-F-12,14,303,3,development,5901.84,oil_transformer_14,,
+oil_12_transformer_14_101_4,Volve,transformer,15/9-F-12,14,101,4,development,5901.84,oil_transformer_14,,
+oil_12_transformer_14_202_4,Volve,transformer,15/9-F-12,14,202,4,development,5901.84,oil_transformer_14,,
+oil_12_transformer_14_303_4,Volve,transformer,15/9-F-12,14,303,4,development,5901.84,oil_transformer_14,,
+oil_12_transformer_14_101_5,Volve,transformer,15/9-F-12,14,101,5,development,5901.84,oil_transformer_14,,
+oil_12_transformer_14_202_5,Volve,transformer,15/9-F-12,14,202,5,development,5901.84,oil_transformer_14,,
+oil_12_transformer_14_303_5,Volve,transformer,15/9-F-12,14,303,5,development,5901.84,oil_transformer_14,,
+oil_14_transformer_14_101_1,Volve,transformer,15/9-F-14,14,101,1,development,5644.37,oil_transformer_14,,
+oil_14_transformer_14_202_1,Volve,transformer,15/9-F-14,14,202,1,development,5644.37,oil_transformer_14,,
+oil_14_transformer_14_303_1,Volve,transformer,15/9-F-14,14,303,1,development,5644.37,oil_transformer_14,,
+oil_14_transformer_14_101_2,Volve,transformer,15/9-F-14,14,101,2,development,5644.37,oil_transformer_14,,
+oil_14_transformer_14_202_2,Volve,transformer,15/9-F-14,14,202,2,development,5644.37,oil_transformer_14,,
+oil_14_transformer_14_303_2,Volve,transformer,15/9-F-14,14,303,2,development,5644.37,oil_transformer_14,,
+oil_14_transformer_14_101_3,Volve,transformer,15/9-F-14,14,101,3,development,5644.37,oil_transformer_14,,
+oil_14_transformer_14_202_3,Volve,transformer,15/9-F-14,14,202,3,development,5644.37,oil_transformer_14,,
+oil_14_transformer_14_303_3,Volve,transformer,15/9-F-14,14,303,3,development,5644.37,oil_transformer_14,,
+oil_14_transformer_14_101_4,Volve,transformer,15/9-F-14,14,101,4,development,5644.37,oil_transformer_14,,
+oil_14_transformer_14_202_4,Volve,transformer,15/9-F-14,14,202,4,development,5644.37,oil_transformer_14,,
+oil_14_transformer_14_303_4,Volve,transformer,15/9-F-14,14,303,4,development,5644.37,oil_transformer_14,,
+oil_14_transformer_14_101_5,Volve,transformer,15/9-F-14,14,101,5,development,5644.37,oil_transformer_14,,
+oil_14_transformer_14_202_5,Volve,transformer,15/9-F-14,14,202,5,development,5644.37,oil_transformer_14,,
+oil_14_transformer_14_303_5,Volve,transformer,15/9-F-14,14,303,5,development,5644.37,oil_transformer_14,,
+oil_1C_transformer_14_101_1,Volve,transformer,15/9-F-1 C,14,101,1,development,1549.81,oil_transformer_14,,
+oil_1C_transformer_14_202_1,Volve,transformer,15/9-F-1 C,14,202,1,development,1549.81,oil_transformer_14,,
+oil_1C_transformer_14_303_1,Volve,transformer,15/9-F-1 C,14,303,1,development,1549.81,oil_transformer_14,,
+oil_1C_transformer_14_101_2,Volve,transformer,15/9-F-1 C,14,101,2,development,1549.81,oil_transformer_14,,
+oil_1C_transformer_14_202_2,Volve,transformer,15/9-F-1 C,14,202,2,development,1549.81,oil_transformer_14,,
+oil_1C_transformer_14_303_2,Volve,transformer,15/9-F-1 C,14,303,2,development,1549.81,oil_transformer_14,,
+oil_1C_transformer_14_101_3,Volve,transformer,15/9-F-1 C,14,101,3,development,1549.81,oil_transformer_14,,
+oil_1C_transformer_14_202_3,Volve,transformer,15/9-F-1 C,14,202,3,development,1549.81,oil_transformer_14,,
+oil_1C_transformer_14_303_3,Volve,transformer,15/9-F-1 C,14,303,3,development,1549.81,oil_transformer_14,,
+oil_1C_transformer_14_101_4,Volve,transformer,15/9-F-1 C,14,101,4,development,1549.81,oil_transformer_14,,
+oil_1C_transformer_14_202_4,Volve,transformer,15/9-F-1 C,14,202,4,development,1549.81,oil_transformer_14,,
+oil_1C_transformer_14_303_4,Volve,transformer,15/9-F-1 C,14,303,4,development,1549.81,oil_transformer_14,,
+oil_1C_transformer_14_101_5,Volve,transformer,15/9-F-1 C,14,101,5,development,1549.81,oil_transformer_14,,
+oil_1C_transformer_14_202_5,Volve,transformer,15/9-F-1 C,14,202,5,development,1549.81,oil_transformer_14,,
+oil_1C_transformer_14_303_5,Volve,transformer,15/9-F-1 C,14,303,5,development,1549.81,oil_transformer_14,,
+oil_11_lstm_14_101_1,Volve,lstm,15/9-F-11,14,101,1,development,1362.32,oil_lstm_14,,
+oil_11_lstm_14_202_1,Volve,lstm,15/9-F-11,14,202,1,development,1362.32,oil_lstm_14,,
+oil_11_lstm_14_303_1,Volve,lstm,15/9-F-11,14,303,1,development,1362.32,oil_lstm_14,,
+oil_11_lstm_14_101_2,Volve,lstm,15/9-F-11,14,101,2,development,1362.32,oil_lstm_14,,
+oil_11_lstm_14_202_2,Volve,lstm,15/9-F-11,14,202,2,development,1362.32,oil_lstm_14,,
+oil_11_lstm_14_303_2,Volve,lstm,15/9-F-11,14,303,2,development,1362.32,oil_lstm_14,,
+oil_11_lstm_14_101_3,Volve,lstm,15/9-F-11,14,101,3,development,2064.61,oil_lstm_14,,
+oil_11_lstm_14_202_3,Volve,lstm,15/9-F-11,14,202,3,development,2064.61,oil_lstm_14,,
+oil_11_lstm_14_303_3,Volve,lstm,15/9-F-11,14,303,3,development,2064.61,oil_lstm_14,,
+oil_11_lstm_14_101_4,Volve,lstm,15/9-F-11,14,101,4,development,2064.61,oil_lstm_14,,
+oil_11_lstm_14_202_4,Volve,lstm,15/9-F-11,14,202,4,development,2064.61,oil_lstm_14,,
+oil_11_lstm_14_303_4,Volve,lstm,15/9-F-11,14,303,4,development,2064.61,oil_lstm_14,,
+oil_11_lstm_14_101_5,Volve,lstm,15/9-F-11,14,101,5,development,2064.61,oil_lstm_14,,
+oil_11_lstm_14_202_5,Volve,lstm,15/9-F-11,14,202,5,development,2064.61,oil_lstm_14,,
+oil_11_lstm_14_303_5,Volve,lstm,15/9-F-11,14,303,5,development,2064.61,oil_lstm_14,,
+oil_12_lstm_14_101_1,Volve,lstm,15/9-F-12,14,101,1,development,5901.84,oil_lstm_14,,
+oil_12_lstm_14_202_1,Volve,lstm,15/9-F-12,14,202,1,development,5901.84,oil_lstm_14,,
+oil_12_lstm_14_303_1,Volve,lstm,15/9-F-12,14,303,1,development,5901.84,oil_lstm_14,,
+oil_12_lstm_14_101_2,Volve,lstm,15/9-F-12,14,101,2,development,5901.84,oil_lstm_14,,
+oil_12_lstm_14_202_2,Volve,lstm,15/9-F-12,14,202,2,development,5901.84,oil_lstm_14,,
+oil_12_lstm_14_303_2,Volve,lstm,15/9-F-12,14,303,2,development,5901.84,oil_lstm_14,,
+oil_12_lstm_14_101_3,Volve,lstm,15/9-F-12,14,101,3,development,5901.84,oil_lstm_14,,
+oil_12_lstm_14_202_3,Volve,lstm,15/9-F-12,14,202,3,development,5901.84,oil_lstm_14,,
+oil_12_lstm_14_303_3,Volve,lstm,15/9-F-12,14,303,3,development,5901.84,oil_lstm_14,,
+oil_12_lstm_14_101_4,Volve,lstm,15/9-F-12,14,101,4,development,5901.84,oil_lstm_14,,
+oil_12_lstm_14_202_4,Volve,lstm,15/9-F-12,14,202,4,development,5901.84,oil_lstm_14,,
+oil_12_lstm_14_303_4,Volve,lstm,15/9-F-12,14,303,4,development,5901.84,oil_lstm_14,,
+oil_12_lstm_14_101_5,Volve,lstm,15/9-F-12,14,101,5,development,5901.84,oil_lstm_14,,
+oil_12_lstm_14_202_5,Volve,lstm,15/9-F-12,14,202,5,development,5901.84,oil_lstm_14,,
+oil_12_lstm_14_303_5,Volve,lstm,15/9-F-12,14,303,5,development,5901.84,oil_lstm_14,,
+oil_14_lstm_14_101_1,Volve,lstm,15/9-F-14,14,101,1,development,5644.37,oil_lstm_14,,
+oil_14_lstm_14_202_1,Volve,lstm,15/9-F-14,14,202,1,development,5644.37,oil_lstm_14,,
+oil_14_lstm_14_303_1,Volve,lstm,15/9-F-14,14,303,1,development,5644.37,oil_lstm_14,,
+oil_14_lstm_14_101_2,Volve,lstm,15/9-F-14,14,101,2,development,5644.37,oil_lstm_14,,
+oil_14_lstm_14_202_2,Volve,lstm,15/9-F-14,14,202,2,development,5644.37,oil_lstm_14,,
+oil_14_lstm_14_303_2,Volve,lstm,15/9-F-14,14,303,2,development,5644.37,oil_lstm_14,,
+oil_14_lstm_14_101_3,Volve,lstm,15/9-F-14,14,101,3,development,5644.37,oil_lstm_14,,
+oil_14_lstm_14_202_3,Volve,lstm,15/9-F-14,14,202,3,development,5644.37,oil_lstm_14,,
+oil_14_lstm_14_303_3,Volve,lstm,15/9-F-14,14,303,3,development,5644.37,oil_lstm_14,,
+oil_14_lstm_14_101_4,Volve,lstm,15/9-F-14,14,101,4,development,5644.37,oil_lstm_14,,
+oil_14_lstm_14_202_4,Volve,lstm,15/9-F-14,14,202,4,development,5644.37,oil_lstm_14,,
+oil_14_lstm_14_303_4,Volve,lstm,15/9-F-14,14,303,4,development,5644.37,oil_lstm_14,,
+oil_14_lstm_14_101_5,Volve,lstm,15/9-F-14,14,101,5,development,5644.37,oil_lstm_14,,
+oil_14_lstm_14_202_5,Volve,lstm,15/9-F-14,14,202,5,development,5644.37,oil_lstm_14,,
+oil_14_lstm_14_303_5,Volve,lstm,15/9-F-14,14,303,5,development,5644.37,oil_lstm_14,,
+oil_1C_lstm_14_101_1,Volve,lstm,15/9-F-1 C,14,101,1,development,1549.81,oil_lstm_14,,
+oil_1C_lstm_14_202_1,Volve,lstm,15/9-F-1 C,14,202,1,development,1549.81,oil_lstm_14,,
+oil_1C_lstm_14_303_1,Volve,lstm,15/9-F-1 C,14,303,1,development,1549.81,oil_lstm_14,,
+oil_1C_lstm_14_101_2,Volve,lstm,15/9-F-1 C,14,101,2,development,1549.81,oil_lstm_14,,
+oil_1C_lstm_14_202_2,Volve,lstm,15/9-F-1 C,14,202,2,development,1549.81,oil_lstm_14,,
+oil_1C_lstm_14_303_2,Volve,lstm,15/9-F-1 C,14,303,2,development,1549.81,oil_lstm_14,,
+oil_1C_lstm_14_101_3,Volve,lstm,15/9-F-1 C,14,101,3,development,1549.81,oil_lstm_14,,
+oil_1C_lstm_14_202_3,Volve,lstm,15/9-F-1 C,14,202,3,development,1549.81,oil_lstm_14,,
+oil_1C_lstm_14_303_3,Volve,lstm,15/9-F-1 C,14,303,3,development,1549.81,oil_lstm_14,,
+oil_1C_lstm_14_101_4,Volve,lstm,15/9-F-1 C,14,101,4,development,1549.81,oil_lstm_14,,
+oil_1C_lstm_14_202_4,Volve,lstm,15/9-F-1 C,14,202,4,development,1549.81,oil_lstm_14,,
+oil_1C_lstm_14_303_4,Volve,lstm,15/9-F-1 C,14,303,4,development,1549.81,oil_lstm_14,,
+oil_1C_lstm_14_101_5,Volve,lstm,15/9-F-1 C,14,101,5,development,1549.81,oil_lstm_14,,
+oil_1C_lstm_14_202_5,Volve,lstm,15/9-F-1 C,14,202,5,development,1549.81,oil_lstm_14,,
+oil_1C_lstm_14_303_5,Volve,lstm,15/9-F-1 C,14,303,5,development,1549.81,oil_lstm_14,,
+oil_11_xgboost_14_101_1,Volve,xgboost,15/9-F-11,14,101,1,development,1362.32,oil_xgboost_14,,
+oil_11_xgboost_14_202_1,Volve,xgboost,15/9-F-11,14,202,1,development,1362.32,oil_xgboost_14,,
+oil_11_xgboost_14_303_1,Volve,xgboost,15/9-F-11,14,303,1,development,1362.32,oil_xgboost_14,,
+oil_11_xgboost_14_101_2,Volve,xgboost,15/9-F-11,14,101,2,development,1362.32,oil_xgboost_14,,
+oil_11_xgboost_14_202_2,Volve,xgboost,15/9-F-11,14,202,2,development,1362.32,oil_xgboost_14,,
+oil_11_xgboost_14_303_2,Volve,xgboost,15/9-F-11,14,303,2,development,1362.32,oil_xgboost_14,,
+oil_11_xgboost_14_101_3,Volve,xgboost,15/9-F-11,14,101,3,development,2064.61,oil_xgboost_14,,
+oil_11_xgboost_14_202_3,Volve,xgboost,15/9-F-11,14,202,3,development,2064.61,oil_xgboost_14,,
+oil_11_xgboost_14_303_3,Volve,xgboost,15/9-F-11,14,303,3,development,2064.61,oil_xgboost_14,,
+oil_11_xgboost_14_101_4,Volve,xgboost,15/9-F-11,14,101,4,development,2064.61,oil_xgboost_14,,
+oil_11_xgboost_14_202_4,Volve,xgboost,15/9-F-11,14,202,4,development,2064.61,oil_xgboost_14,,
+oil_11_xgboost_14_303_4,Volve,xgboost,15/9-F-11,14,303,4,development,2064.61,oil_xgboost_14,,
+oil_11_xgboost_14_101_5,Volve,xgboost,15/9-F-11,14,101,5,development,2064.61,oil_xgboost_14,,
+oil_11_xgboost_14_202_5,Volve,xgboost,15/9-F-11,14,202,5,development,2064.61,oil_xgboost_14,,
+oil_11_xgboost_14_303_5,Volve,xgboost,15/9-F-11,14,303,5,development,2064.61,oil_xgboost_14,,
+oil_12_xgboost_14_101_1,Volve,xgboost,15/9-F-12,14,101,1,development,5901.84,oil_xgboost_14,,
+oil_12_xgboost_14_202_1,Volve,xgboost,15/9-F-12,14,202,1,development,5901.84,oil_xgboost_14,,
+oil_12_xgboost_14_303_1,Volve,xgboost,15/9-F-12,14,303,1,development,5901.84,oil_xgboost_14,,
+oil_12_xgboost_14_101_2,Volve,xgboost,15/9-F-12,14,101,2,development,5901.84,oil_xgboost_14,,
+oil_12_xgboost_14_202_2,Volve,xgboost,15/9-F-12,14,202,2,development,5901.84,oil_xgboost_14,,
+oil_12_xgboost_14_303_2,Volve,xgboost,15/9-F-12,14,303,2,development,5901.84,oil_xgboost_14,,
+oil_12_xgboost_14_101_3,Volve,xgboost,15/9-F-12,14,101,3,development,5901.84,oil_xgboost_14,,
+oil_12_xgboost_14_202_3,Volve,xgboost,15/9-F-12,14,202,3,development,5901.84,oil_xgboost_14,,
+oil_12_xgboost_14_303_3,Volve,xgboost,15/9-F-12,14,303,3,development,5901.84,oil_xgboost_14,,
+oil_12_xgboost_14_101_4,Volve,xgboost,15/9-F-12,14,101,4,development,5901.84,oil_xgboost_14,,
+oil_12_xgboost_14_202_4,Volve,xgboost,15/9-F-12,14,202,4,development,5901.84,oil_xgboost_14,,
+oil_12_xgboost_14_303_4,Volve,xgboost,15/9-F-12,14,303,4,development,5901.84,oil_xgboost_14,,
+oil_12_xgboost_14_101_5,Volve,xgboost,15/9-F-12,14,101,5,development,5901.84,oil_xgboost_14,,
+oil_12_xgboost_14_202_5,Volve,xgboost,15/9-F-12,14,202,5,development,5901.84,oil_xgboost_14,,
+oil_12_xgboost_14_303_5,Volve,xgboost,15/9-F-12,14,303,5,development,5901.84,oil_xgboost_14,,
+oil_14_xgboost_14_101_1,Volve,xgboost,15/9-F-14,14,101,1,development,5644.37,oil_xgboost_14,,
+oil_14_xgboost_14_202_1,Volve,xgboost,15/9-F-14,14,202,1,development,5644.37,oil_xgboost_14,,
+oil_14_xgboost_14_303_1,Volve,xgboost,15/9-F-14,14,303,1,development,5644.37,oil_xgboost_14,,
+oil_14_xgboost_14_101_2,Volve,xgboost,15/9-F-14,14,101,2,development,5644.37,oil_xgboost_14,,
+oil_14_xgboost_14_202_2,Volve,xgboost,15/9-F-14,14,202,2,development,5644.37,oil_xgboost_14,,
+oil_14_xgboost_14_303_2,Volve,xgboost,15/9-F-14,14,303,2,development,5644.37,oil_xgboost_14,,
+oil_14_xgboost_14_101_3,Volve,xgboost,15/9-F-14,14,101,3,development,5644.37,oil_xgboost_14,,
+oil_14_xgboost_14_202_3,Volve,xgboost,15/9-F-14,14,202,3,development,5644.37,oil_xgboost_14,,
+oil_14_xgboost_14_303_3,Volve,xgboost,15/9-F-14,14,303,3,development,5644.37,oil_xgboost_14,,
+oil_14_xgboost_14_101_4,Volve,xgboost,15/9-F-14,14,101,4,development,5644.37,oil_xgboost_14,,
+oil_14_xgboost_14_202_4,Volve,xgboost,15/9-F-14,14,202,4,development,5644.37,oil_xgboost_14,,
+oil_14_xgboost_14_303_4,Volve,xgboost,15/9-F-14,14,303,4,development,5644.37,oil_xgboost_14,,
+oil_14_xgboost_14_101_5,Volve,xgboost,15/9-F-14,14,101,5,development,5644.37,oil_xgboost_14,,
+oil_14_xgboost_14_202_5,Volve,xgboost,15/9-F-14,14,202,5,development,5644.37,oil_xgboost_14,,
+oil_14_xgboost_14_303_5,Volve,xgboost,15/9-F-14,14,303,5,development,5644.37,oil_xgboost_14,,
+oil_1C_xgboost_14_101_1,Volve,xgboost,15/9-F-1 C,14,101,1,development,1549.81,oil_xgboost_14,,
+oil_1C_xgboost_14_202_1,Volve,xgboost,15/9-F-1 C,14,202,1,development,1549.81,oil_xgboost_14,,
+oil_1C_xgboost_14_303_1,Volve,xgboost,15/9-F-1 C,14,303,1,development,1549.81,oil_xgboost_14,,
+oil_1C_xgboost_14_101_2,Volve,xgboost,15/9-F-1 C,14,101,2,development,1549.81,oil_xgboost_14,,
+oil_1C_xgboost_14_202_2,Volve,xgboost,15/9-F-1 C,14,202,2,development,1549.81,oil_xgboost_14,,
+oil_1C_xgboost_14_303_2,Volve,xgboost,15/9-F-1 C,14,303,2,development,1549.81,oil_xgboost_14,,
+oil_1C_xgboost_14_101_3,Volve,xgboost,15/9-F-1 C,14,101,3,development,1549.81,oil_xgboost_14,,
+oil_1C_xgboost_14_202_3,Volve,xgboost,15/9-F-1 C,14,202,3,development,1549.81,oil_xgboost_14,,
+oil_1C_xgboost_14_303_3,Volve,xgboost,15/9-F-1 C,14,303,3,development,1549.81,oil_xgboost_14,,
+oil_1C_xgboost_14_101_4,Volve,xgboost,15/9-F-1 C,14,101,4,development,1549.81,oil_xgboost_14,,
+oil_1C_xgboost_14_202_4,Volve,xgboost,15/9-F-1 C,14,202,4,development,1549.81,oil_xgboost_14,,
+oil_1C_xgboost_14_303_4,Volve,xgboost,15/9-F-1 C,14,303,4,development,1549.81,oil_xgboost_14,,
+oil_1C_xgboost_14_101_5,Volve,xgboost,15/9-F-1 C,14,101,5,development,1549.81,oil_xgboost_14,,
+oil_1C_xgboost_14_202_5,Volve,xgboost,15/9-F-1 C,14,202,5,development,1549.81,oil_xgboost_14,,
+oil_1C_xgboost_14_303_5,Volve,xgboost,15/9-F-1 C,14,303,5,development,1549.81,oil_xgboost_14,,
+wind_T01_lstm_1_101_1,Hill of Towie,lstm,T01,1,101,1,development,880.9521919305975,wind_lstm_1,,
+wind_T11_lstm_1_101_1,Hill of Towie,lstm,T11,1,101,1,development,916.5380663245719,wind_lstm_1,,
+wind_T21_lstm_1_101_1,Hill of Towie,lstm,T21,1,101,1,development,901.6189477370743,wind_lstm_1,,
+wind_T01_lstm_1_202_1,Hill of Towie,lstm,T01,1,202,1,development,880.9521919305975,wind_lstm_1,,
+wind_T11_lstm_1_202_1,Hill of Towie,lstm,T11,1,202,1,development,916.5380663245719,wind_lstm_1,,
+wind_T21_lstm_1_202_1,Hill of Towie,lstm,T21,1,202,1,development,901.6189477370743,wind_lstm_1,,
+wind_T01_lstm_1_303_1,Hill of Towie,lstm,T01,1,303,1,development,880.9521919305975,wind_lstm_1,,
+wind_T11_lstm_1_303_1,Hill of Towie,lstm,T11,1,303,1,development,916.5380663245719,wind_lstm_1,,
+wind_T21_lstm_1_303_1,Hill of Towie,lstm,T21,1,303,1,development,901.6189477370743,wind_lstm_1,,
+wind_T01_lstm_6_101_1,Hill of Towie,lstm,T01,6,101,1,development,881.478676836296,wind_lstm_6,,
+wind_T11_lstm_6_101_1,Hill of Towie,lstm,T11,6,101,1,development,917.0705132402904,wind_lstm_6,,
+wind_T21_lstm_6_101_1,Hill of Towie,lstm,T21,6,101,1,development,902.1133098320676,wind_lstm_6,,
+wind_T01_lstm_6_202_1,Hill of Towie,lstm,T01,6,202,1,development,881.478676836296,wind_lstm_6,,
+wind_T11_lstm_6_202_1,Hill of Towie,lstm,T11,6,202,1,development,917.0705132402904,wind_lstm_6,,
+wind_T21_lstm_6_202_1,Hill of Towie,lstm,T21,6,202,1,development,902.1133098320676,wind_lstm_6,,
+wind_T01_lstm_6_303_1,Hill of Towie,lstm,T01,6,303,1,development,881.478676836296,wind_lstm_6,,
+wind_T11_lstm_6_303_1,Hill of Towie,lstm,T11,6,303,1,development,917.0705132402904,wind_lstm_6,,
+wind_T21_lstm_6_303_1,Hill of Towie,lstm,T21,6,303,1,development,902.1133098320676,wind_lstm_6,,
+wind_T01_transformer_1_101_1,Hill of Towie,transformer,T01,1,101,1,development,880.9521919305975,wind_transformer_1,,
+wind_T11_transformer_1_101_1,Hill of Towie,transformer,T11,1,101,1,development,916.5380663245719,wind_transformer_1,,
+wind_T21_transformer_1_101_1,Hill of Towie,transformer,T21,1,101,1,development,901.6189477370743,wind_transformer_1,,
+wind_T01_transformer_1_202_1,Hill of Towie,transformer,T01,1,202,1,development,880.9521919305975,wind_transformer_1,,
+wind_T11_transformer_1_202_1,Hill of Towie,transformer,T11,1,202,1,development,916.5380663245719,wind_transformer_1,,
+wind_T21_transformer_1_202_1,Hill of Towie,transformer,T21,1,202,1,development,901.6189477370743,wind_transformer_1,,
+wind_T01_transformer_1_303_1,Hill of Towie,transformer,T01,1,303,1,development,880.9521919305975,wind_transformer_1,,
+wind_T11_transformer_1_303_1,Hill of Towie,transformer,T11,1,303,1,development,916.5380663245719,wind_transformer_1,,
+wind_T21_transformer_1_303_1,Hill of Towie,transformer,T21,1,303,1,development,901.6189477370743,wind_transformer_1,,
+wind_T01_transformer_6_101_1,Hill of Towie,transformer,T01,6,101,1,development,881.478676836296,wind_transformer_6,,
+wind_T11_transformer_6_101_1,Hill of Towie,transformer,T11,6,101,1,development,917.0705132402904,wind_transformer_6,,
+wind_T21_transformer_6_101_1,Hill of Towie,transformer,T21,6,101,1,development,902.1133098320676,wind_transformer_6,,
+wind_T01_transformer_6_202_1,Hill of Towie,transformer,T01,6,202,1,development,881.478676836296,wind_transformer_6,,
+wind_T11_transformer_6_202_1,Hill of Towie,transformer,T11,6,202,1,development,917.0705132402904,wind_transformer_6,,
+wind_T21_transformer_6_202_1,Hill of Towie,transformer,T21,6,202,1,development,902.1133098320676,wind_transformer_6,,
+wind_T01_transformer_6_303_1,Hill of Towie,transformer,T01,6,303,1,development,881.478676836296,wind_transformer_6,,
+wind_T11_transformer_6_303_1,Hill of Towie,transformer,T11,6,303,1,development,917.0705132402904,wind_transformer_6,,
+wind_T21_transformer_6_303_1,Hill of Towie,transformer,T21,6,303,1,development,902.1133098320676,wind_transformer_6,,
+wind_T01_xgboost_1_101_1,Hill of Towie,xgboost,T01,1,101,1,development,880.9521919305975,wind_xgboost_1,,
+wind_T11_xgboost_1_101_1,Hill of Towie,xgboost,T11,1,101,1,development,916.5380663245719,wind_xgboost_1,,
+wind_T21_xgboost_1_101_1,Hill of Towie,xgboost,T21,1,101,1,development,901.6189477370743,wind_xgboost_1,,
+wind_T01_xgboost_1_202_1,Hill of Towie,xgboost,T01,1,202,1,development,880.9521919305975,wind_xgboost_1,,
+wind_T11_xgboost_1_202_1,Hill of Towie,xgboost,T11,1,202,1,development,916.5380663245719,wind_xgboost_1,,
+wind_T21_xgboost_1_202_1,Hill of Towie,xgboost,T21,1,202,1,development,901.6189477370743,wind_xgboost_1,,
+wind_T01_xgboost_1_303_1,Hill of Towie,xgboost,T01,1,303,1,development,880.9521919305975,wind_xgboost_1,,
+wind_T11_xgboost_1_303_1,Hill of Towie,xgboost,T11,1,303,1,development,916.5380663245719,wind_xgboost_1,,
+wind_T21_xgboost_1_303_1,Hill of Towie,xgboost,T21,1,303,1,development,901.6189477370743,wind_xgboost_1,,
+wind_T01_xgboost_6_101_1,Hill of Towie,xgboost,T01,6,101,1,development,881.478676836296,wind_xgboost_6,,
+wind_T11_xgboost_6_101_1,Hill of Towie,xgboost,T11,6,101,1,development,917.0705132402904,wind_xgboost_6,,
+wind_T21_xgboost_6_101_1,Hill of Towie,xgboost,T21,6,101,1,development,902.1133098320676,wind_xgboost_6,,
+wind_T01_xgboost_6_202_1,Hill of Towie,xgboost,T01,6,202,1,development,881.478676836296,wind_xgboost_6,,
+wind_T11_xgboost_6_202_1,Hill of Towie,xgboost,T11,6,202,1,development,917.0705132402904,wind_xgboost_6,,
+wind_T21_xgboost_6_202_1,Hill of Towie,xgboost,T21,6,202,1,development,902.1133098320676,wind_xgboost_6,,
+wind_T01_xgboost_6_303_1,Hill of Towie,xgboost,T01,6,303,1,development,881.478676836296,wind_xgboost_6,,
+wind_T11_xgboost_6_303_1,Hill of Towie,xgboost,T11,6,303,1,development,917.0705132402904,wind_xgboost_6,,
+wind_T21_xgboost_6_303_1,Hill of Towie,xgboost,T21,6,303,1,development,902.1133098320676,wind_xgboost_6,,
+oil_11_transformer_1_1001_0,Volve,transformer,15/9-F-11,1,1001,0,evaluation,2064.61,oil_transformer_1,274,2016-04-23
+oil_11_transformer_1_1002_0,Volve,transformer,15/9-F-11,1,1002,0,evaluation,2064.61,oil_transformer_1,90,2016-04-23
+oil_11_transformer_1_1003_0,Volve,transformer,15/9-F-11,1,1003,0,evaluation,2064.61,oil_transformer_1,48,2016-04-23
+oil_11_transformer_1_1004_0,Volve,transformer,15/9-F-11,1,1004,0,evaluation,2064.61,oil_transformer_1,260,2016-04-23
+oil_11_transformer_1_1005_0,Volve,transformer,15/9-F-11,1,1005,0,evaluation,2064.61,oil_transformer_1,50,2016-04-23
+oil_12_transformer_1_1001_0,Volve,transformer,15/9-F-12,1,1001,0,evaluation,5901.84,oil_transformer_1,122,2015-10-17
+oil_12_transformer_1_1002_0,Volve,transformer,15/9-F-12,1,1002,0,evaluation,5901.84,oil_transformer_1,199,2015-10-17
+oil_12_transformer_1_1003_0,Volve,transformer,15/9-F-12,1,1003,0,evaluation,5901.84,oil_transformer_1,186,2015-10-17
+oil_12_transformer_1_1004_0,Volve,transformer,15/9-F-12,1,1004,0,evaluation,5901.84,oil_transformer_1,81,2015-10-17
+oil_12_transformer_1_1005_0,Volve,transformer,15/9-F-12,1,1005,0,evaluation,5901.84,oil_transformer_1,93,2015-10-17
+oil_14_transformer_1_1001_0,Volve,transformer,15/9-F-14,1,1001,0,evaluation,5644.37,oil_transformer_1,57,2015-10-17
+oil_14_transformer_1_1002_0,Volve,transformer,15/9-F-14,1,1002,0,evaluation,5644.37,oil_transformer_1,44,2015-10-17
+oil_14_transformer_1_1003_0,Volve,transformer,15/9-F-14,1,1003,0,evaluation,5644.37,oil_transformer_1,31,2015-10-17
+oil_14_transformer_1_1004_0,Volve,transformer,15/9-F-14,1,1004,0,evaluation,5644.37,oil_transformer_1,30,2015-10-17
+oil_14_transformer_1_1005_0,Volve,transformer,15/9-F-14,1,1005,0,evaluation,5644.37,oil_transformer_1,39,2015-10-17
+oil_1C_transformer_1_1001_0,Volve,transformer,15/9-F-1 C,1,1001,0,evaluation,1549.81,oil_transformer_1,300,2016-01-07
+oil_1C_transformer_1_1002_0,Volve,transformer,15/9-F-1 C,1,1002,0,evaluation,1549.81,oil_transformer_1,297,2016-01-07
+oil_1C_transformer_1_1003_0,Volve,transformer,15/9-F-1 C,1,1003,0,evaluation,1549.81,oil_transformer_1,40,2016-01-07
+oil_1C_transformer_1_1004_0,Volve,transformer,15/9-F-1 C,1,1004,0,evaluation,1549.81,oil_transformer_1,276,2016-01-07
+oil_1C_transformer_1_1005_0,Volve,transformer,15/9-F-1 C,1,1005,0,evaluation,1549.81,oil_transformer_1,44,2016-01-07
+oil_11_lstm_1_1001_0,Volve,lstm,15/9-F-11,1,1001,0,evaluation,2064.61,oil_lstm_1,50,2016-04-23
+oil_11_lstm_1_1002_0,Volve,lstm,15/9-F-11,1,1002,0,evaluation,2064.61,oil_lstm_1,131,2016-04-23
+oil_11_lstm_1_1003_0,Volve,lstm,15/9-F-11,1,1003,0,evaluation,2064.61,oil_lstm_1,30,2016-04-23
+oil_11_lstm_1_1004_0,Volve,lstm,15/9-F-11,1,1004,0,evaluation,2064.61,oil_lstm_1,41,2016-04-23
+oil_11_lstm_1_1005_0,Volve,lstm,15/9-F-11,1,1005,0,evaluation,2064.61,oil_lstm_1,202,2016-04-23
+oil_12_lstm_1_1001_0,Volve,lstm,15/9-F-12,1,1001,0,evaluation,5901.84,oil_lstm_1,132,2015-10-17
+oil_12_lstm_1_1002_0,Volve,lstm,15/9-F-12,1,1002,0,evaluation,5901.84,oil_lstm_1,126,2015-10-17
+oil_12_lstm_1_1003_0,Volve,lstm,15/9-F-12,1,1003,0,evaluation,5901.84,oil_lstm_1,97,2015-10-17
+oil_12_lstm_1_1004_0,Volve,lstm,15/9-F-12,1,1004,0,evaluation,5901.84,oil_lstm_1,137,2015-10-17
+oil_12_lstm_1_1005_0,Volve,lstm,15/9-F-12,1,1005,0,evaluation,5901.84,oil_lstm_1,31,2015-10-17
+oil_14_lstm_1_1001_0,Volve,lstm,15/9-F-14,1,1001,0,evaluation,5644.37,oil_lstm_1,32,2015-10-17
+oil_14_lstm_1_1002_0,Volve,lstm,15/9-F-14,1,1002,0,evaluation,5644.37,oil_lstm_1,39,2015-10-17
+oil_14_lstm_1_1003_0,Volve,lstm,15/9-F-14,1,1003,0,evaluation,5644.37,oil_lstm_1,191,2015-10-17
+oil_14_lstm_1_1004_0,Volve,lstm,15/9-F-14,1,1004,0,evaluation,5644.37,oil_lstm_1,54,2015-10-17
+oil_14_lstm_1_1005_0,Volve,lstm,15/9-F-14,1,1005,0,evaluation,5644.37,oil_lstm_1,80,2015-10-17
+oil_1C_lstm_1_1001_0,Volve,lstm,15/9-F-1 C,1,1001,0,evaluation,1549.81,oil_lstm_1,167,2016-01-07
+oil_1C_lstm_1_1002_0,Volve,lstm,15/9-F-1 C,1,1002,0,evaluation,1549.81,oil_lstm_1,262,2016-01-07
+oil_1C_lstm_1_1003_0,Volve,lstm,15/9-F-1 C,1,1003,0,evaluation,1549.81,oil_lstm_1,263,2016-01-07
+oil_1C_lstm_1_1004_0,Volve,lstm,15/9-F-1 C,1,1004,0,evaluation,1549.81,oil_lstm_1,176,2016-01-07
+oil_1C_lstm_1_1005_0,Volve,lstm,15/9-F-1 C,1,1005,0,evaluation,1549.81,oil_lstm_1,195,2016-01-07
+oil_11_xgboost_1_1001_0,Volve,xgboost,15/9-F-11,1,1001,0,evaluation,2064.61,oil_xgboost_1,,2016-04-23
+oil_11_xgboost_1_1002_0,Volve,xgboost,15/9-F-11,1,1002,0,evaluation,2064.61,oil_xgboost_1,,2016-04-23
+oil_11_xgboost_1_1003_0,Volve,xgboost,15/9-F-11,1,1003,0,evaluation,2064.61,oil_xgboost_1,,2016-04-23
+oil_11_xgboost_1_1004_0,Volve,xgboost,15/9-F-11,1,1004,0,evaluation,2064.61,oil_xgboost_1,,2016-04-23
+oil_11_xgboost_1_1005_0,Volve,xgboost,15/9-F-11,1,1005,0,evaluation,2064.61,oil_xgboost_1,,2016-04-23
+oil_12_xgboost_1_1001_0,Volve,xgboost,15/9-F-12,1,1001,0,evaluation,5901.84,oil_xgboost_1,,2015-10-17
+oil_12_xgboost_1_1002_0,Volve,xgboost,15/9-F-12,1,1002,0,evaluation,5901.84,oil_xgboost_1,,2015-10-17
+oil_12_xgboost_1_1003_0,Volve,xgboost,15/9-F-12,1,1003,0,evaluation,5901.84,oil_xgboost_1,,2015-10-17
+oil_12_xgboost_1_1004_0,Volve,xgboost,15/9-F-12,1,1004,0,evaluation,5901.84,oil_xgboost_1,,2015-10-17
+oil_12_xgboost_1_1005_0,Volve,xgboost,15/9-F-12,1,1005,0,evaluation,5901.84,oil_xgboost_1,,2015-10-17
+oil_14_xgboost_1_1001_0,Volve,xgboost,15/9-F-14,1,1001,0,evaluation,5644.37,oil_xgboost_1,,2015-10-17
+oil_14_xgboost_1_1002_0,Volve,xgboost,15/9-F-14,1,1002,0,evaluation,5644.37,oil_xgboost_1,,2015-10-17
+oil_14_xgboost_1_1003_0,Volve,xgboost,15/9-F-14,1,1003,0,evaluation,5644.37,oil_xgboost_1,,2015-10-17
+oil_14_xgboost_1_1004_0,Volve,xgboost,15/9-F-14,1,1004,0,evaluation,5644.37,oil_xgboost_1,,2015-10-17
+oil_14_xgboost_1_1005_0,Volve,xgboost,15/9-F-14,1,1005,0,evaluation,5644.37,oil_xgboost_1,,2015-10-17
+oil_1C_xgboost_1_1001_0,Volve,xgboost,15/9-F-1 C,1,1001,0,evaluation,1549.81,oil_xgboost_1,,2016-01-07
+oil_1C_xgboost_1_1002_0,Volve,xgboost,15/9-F-1 C,1,1002,0,evaluation,1549.81,oil_xgboost_1,,2016-01-07
+oil_1C_xgboost_1_1003_0,Volve,xgboost,15/9-F-1 C,1,1003,0,evaluation,1549.81,oil_xgboost_1,,2016-01-07
+oil_1C_xgboost_1_1004_0,Volve,xgboost,15/9-F-1 C,1,1004,0,evaluation,1549.81,oil_xgboost_1,,2016-01-07
+oil_1C_xgboost_1_1005_0,Volve,xgboost,15/9-F-1 C,1,1005,0,evaluation,1549.81,oil_xgboost_1,,2016-01-07
+oil_11_transformer_7_1001_0,Volve,transformer,15/9-F-11,7,1001,0,evaluation,2064.61,oil_transformer_7,142,2016-04-11
+oil_11_transformer_7_1002_0,Volve,transformer,15/9-F-11,7,1002,0,evaluation,2064.61,oil_transformer_7,230,2016-04-11
+oil_11_transformer_7_1003_0,Volve,transformer,15/9-F-11,7,1003,0,evaluation,2064.61,oil_transformer_7,105,2016-04-11
+oil_11_transformer_7_1004_0,Volve,transformer,15/9-F-11,7,1004,0,evaluation,2064.61,oil_transformer_7,161,2016-04-11
+oil_11_transformer_7_1005_0,Volve,transformer,15/9-F-11,7,1005,0,evaluation,2064.61,oil_transformer_7,65,2016-04-11
+oil_12_transformer_7_1001_0,Volve,transformer,15/9-F-12,7,1001,0,evaluation,5901.84,oil_transformer_7,50,2015-10-05
+oil_12_transformer_7_1002_0,Volve,transformer,15/9-F-12,7,1002,0,evaluation,5901.84,oil_transformer_7,120,2015-10-05
+oil_12_transformer_7_1003_0,Volve,transformer,15/9-F-12,7,1003,0,evaluation,5901.84,oil_transformer_7,87,2015-10-05
+oil_12_transformer_7_1004_0,Volve,transformer,15/9-F-12,7,1004,0,evaluation,5901.84,oil_transformer_7,97,2015-10-05
+oil_12_transformer_7_1005_0,Volve,transformer,15/9-F-12,7,1005,0,evaluation,5901.84,oil_transformer_7,81,2015-10-05
+oil_14_transformer_7_1001_0,Volve,transformer,15/9-F-14,7,1001,0,evaluation,5644.37,oil_transformer_7,117,2015-10-05
+oil_14_transformer_7_1002_0,Volve,transformer,15/9-F-14,7,1002,0,evaluation,5644.37,oil_transformer_7,32,2015-10-05
+oil_14_transformer_7_1003_0,Volve,transformer,15/9-F-14,7,1003,0,evaluation,5644.37,oil_transformer_7,90,2015-10-05
+oil_14_transformer_7_1004_0,Volve,transformer,15/9-F-14,7,1004,0,evaluation,5644.37,oil_transformer_7,125,2015-10-05
+oil_14_transformer_7_1005_0,Volve,transformer,15/9-F-14,7,1005,0,evaluation,5644.37,oil_transformer_7,142,2015-10-05
+oil_1C_transformer_7_1001_0,Volve,transformer,15/9-F-1 C,7,1001,0,evaluation,1549.81,oil_transformer_7,297,2015-12-26
+oil_1C_transformer_7_1002_0,Volve,transformer,15/9-F-1 C,7,1002,0,evaluation,1549.81,oil_transformer_7,76,2015-12-26
+oil_1C_transformer_7_1003_0,Volve,transformer,15/9-F-1 C,7,1003,0,evaluation,1549.81,oil_transformer_7,64,2015-12-26
+oil_1C_transformer_7_1004_0,Volve,transformer,15/9-F-1 C,7,1004,0,evaluation,1549.81,oil_transformer_7,42,2015-12-26
+oil_1C_transformer_7_1005_0,Volve,transformer,15/9-F-1 C,7,1005,0,evaluation,1549.81,oil_transformer_7,35,2015-12-26
+oil_11_lstm_7_1001_0,Volve,lstm,15/9-F-11,7,1001,0,evaluation,2064.61,oil_lstm_7,59,2016-04-11
+oil_11_lstm_7_1002_0,Volve,lstm,15/9-F-11,7,1002,0,evaluation,2064.61,oil_lstm_7,229,2016-04-11
+oil_11_lstm_7_1003_0,Volve,lstm,15/9-F-11,7,1003,0,evaluation,2064.61,oil_lstm_7,63,2016-04-11
+oil_11_lstm_7_1004_0,Volve,lstm,15/9-F-11,7,1004,0,evaluation,2064.61,oil_lstm_7,30,2016-04-11
+oil_11_lstm_7_1005_0,Volve,lstm,15/9-F-11,7,1005,0,evaluation,2064.61,oil_lstm_7,54,2016-04-11
+oil_12_lstm_7_1001_0,Volve,lstm,15/9-F-12,7,1001,0,evaluation,5901.84,oil_lstm_7,56,2015-10-05
+oil_12_lstm_7_1002_0,Volve,lstm,15/9-F-12,7,1002,0,evaluation,5901.84,oil_lstm_7,41,2015-10-05
+oil_12_lstm_7_1003_0,Volve,lstm,15/9-F-12,7,1003,0,evaluation,5901.84,oil_lstm_7,47,2015-10-05
+oil_12_lstm_7_1004_0,Volve,lstm,15/9-F-12,7,1004,0,evaluation,5901.84,oil_lstm_7,44,2015-10-05
+oil_12_lstm_7_1005_0,Volve,lstm,15/9-F-12,7,1005,0,evaluation,5901.84,oil_lstm_7,42,2015-10-05
+oil_14_lstm_7_1001_0,Volve,lstm,15/9-F-14,7,1001,0,evaluation,5644.37,oil_lstm_7,99,2015-10-05
+oil_14_lstm_7_1002_0,Volve,lstm,15/9-F-14,7,1002,0,evaluation,5644.37,oil_lstm_7,48,2015-10-05
+oil_14_lstm_7_1003_0,Volve,lstm,15/9-F-14,7,1003,0,evaluation,5644.37,oil_lstm_7,95,2015-10-05
+oil_14_lstm_7_1004_0,Volve,lstm,15/9-F-14,7,1004,0,evaluation,5644.37,oil_lstm_7,30,2015-10-05
+oil_14_lstm_7_1005_0,Volve,lstm,15/9-F-14,7,1005,0,evaluation,5644.37,oil_lstm_7,75,2015-10-05
+oil_1C_lstm_7_1001_0,Volve,lstm,15/9-F-1 C,7,1001,0,evaluation,1549.81,oil_lstm_7,139,2015-12-26
+oil_1C_lstm_7_1002_0,Volve,lstm,15/9-F-1 C,7,1002,0,evaluation,1549.81,oil_lstm_7,168,2015-12-26
+oil_1C_lstm_7_1003_0,Volve,lstm,15/9-F-1 C,7,1003,0,evaluation,1549.81,oil_lstm_7,168,2015-12-26
+oil_1C_lstm_7_1004_0,Volve,lstm,15/9-F-1 C,7,1004,0,evaluation,1549.81,oil_lstm_7,260,2015-12-26
+oil_1C_lstm_7_1005_0,Volve,lstm,15/9-F-1 C,7,1005,0,evaluation,1549.81,oil_lstm_7,163,2015-12-26
+oil_11_xgboost_7_1001_0,Volve,xgboost,15/9-F-11,7,1001,0,evaluation,2064.61,oil_xgboost_7,,2016-04-11
+oil_11_xgboost_7_1002_0,Volve,xgboost,15/9-F-11,7,1002,0,evaluation,2064.61,oil_xgboost_7,,2016-04-11
+oil_11_xgboost_7_1003_0,Volve,xgboost,15/9-F-11,7,1003,0,evaluation,2064.61,oil_xgboost_7,,2016-04-11
+oil_11_xgboost_7_1004_0,Volve,xgboost,15/9-F-11,7,1004,0,evaluation,2064.61,oil_xgboost_7,,2016-04-11
+oil_11_xgboost_7_1005_0,Volve,xgboost,15/9-F-11,7,1005,0,evaluation,2064.61,oil_xgboost_7,,2016-04-11
+oil_12_xgboost_7_1001_0,Volve,xgboost,15/9-F-12,7,1001,0,evaluation,5901.84,oil_xgboost_7,,2015-10-05
+oil_12_xgboost_7_1002_0,Volve,xgboost,15/9-F-12,7,1002,0,evaluation,5901.84,oil_xgboost_7,,2015-10-05
+oil_12_xgboost_7_1003_0,Volve,xgboost,15/9-F-12,7,1003,0,evaluation,5901.84,oil_xgboost_7,,2015-10-05
+oil_12_xgboost_7_1004_0,Volve,xgboost,15/9-F-12,7,1004,0,evaluation,5901.84,oil_xgboost_7,,2015-10-05
+oil_12_xgboost_7_1005_0,Volve,xgboost,15/9-F-12,7,1005,0,evaluation,5901.84,oil_xgboost_7,,2015-10-05
+oil_14_xgboost_7_1001_0,Volve,xgboost,15/9-F-14,7,1001,0,evaluation,5644.37,oil_xgboost_7,,2015-10-05
+oil_14_xgboost_7_1002_0,Volve,xgboost,15/9-F-14,7,1002,0,evaluation,5644.37,oil_xgboost_7,,2015-10-05
+oil_14_xgboost_7_1003_0,Volve,xgboost,15/9-F-14,7,1003,0,evaluation,5644.37,oil_xgboost_7,,2015-10-05
+oil_14_xgboost_7_1004_0,Volve,xgboost,15/9-F-14,7,1004,0,evaluation,5644.37,oil_xgboost_7,,2015-10-05
+oil_14_xgboost_7_1005_0,Volve,xgboost,15/9-F-14,7,1005,0,evaluation,5644.37,oil_xgboost_7,,2015-10-05
+oil_1C_xgboost_7_1001_0,Volve,xgboost,15/9-F-1 C,7,1001,0,evaluation,1549.81,oil_xgboost_7,,2015-12-26
+oil_1C_xgboost_7_1002_0,Volve,xgboost,15/9-F-1 C,7,1002,0,evaluation,1549.81,oil_xgboost_7,,2015-12-26
+oil_1C_xgboost_7_1003_0,Volve,xgboost,15/9-F-1 C,7,1003,0,evaluation,1549.81,oil_xgboost_7,,2015-12-26
+oil_1C_xgboost_7_1004_0,Volve,xgboost,15/9-F-1 C,7,1004,0,evaluation,1549.81,oil_xgboost_7,,2015-12-26
+oil_1C_xgboost_7_1005_0,Volve,xgboost,15/9-F-1 C,7,1005,0,evaluation,1549.81,oil_xgboost_7,,2015-12-26
+oil_11_transformer_14_1001_0,Volve,transformer,15/9-F-11,14,1001,0,evaluation,2064.61,oil_transformer_14,260,2016-03-28
+oil_11_transformer_14_1002_0,Volve,transformer,15/9-F-11,14,1002,0,evaluation,2064.61,oil_transformer_14,102,2016-03-28
+oil_11_transformer_14_1003_0,Volve,transformer,15/9-F-11,14,1003,0,evaluation,2064.61,oil_transformer_14,156,2016-03-28
+oil_11_transformer_14_1004_0,Volve,transformer,15/9-F-11,14,1004,0,evaluation,2064.61,oil_transformer_14,34,2016-03-28
+oil_11_transformer_14_1005_0,Volve,transformer,15/9-F-11,14,1005,0,evaluation,2064.61,oil_transformer_14,36,2016-03-28
+oil_12_transformer_14_1001_0,Volve,transformer,15/9-F-12,14,1001,0,evaluation,5901.84,oil_transformer_14,118,2015-09-21
+oil_12_transformer_14_1002_0,Volve,transformer,15/9-F-12,14,1002,0,evaluation,5901.84,oil_transformer_14,84,2015-09-21
+oil_12_transformer_14_1003_0,Volve,transformer,15/9-F-12,14,1003,0,evaluation,5901.84,oil_transformer_14,85,2015-09-21
+oil_12_transformer_14_1004_0,Volve,transformer,15/9-F-12,14,1004,0,evaluation,5901.84,oil_transformer_14,57,2015-09-21
+oil_12_transformer_14_1005_0,Volve,transformer,15/9-F-12,14,1005,0,evaluation,5901.84,oil_transformer_14,84,2015-09-21
+oil_14_transformer_14_1001_0,Volve,transformer,15/9-F-14,14,1001,0,evaluation,5644.37,oil_transformer_14,113,2015-09-21
+oil_14_transformer_14_1002_0,Volve,transformer,15/9-F-14,14,1002,0,evaluation,5644.37,oil_transformer_14,58,2015-09-21
+oil_14_transformer_14_1003_0,Volve,transformer,15/9-F-14,14,1003,0,evaluation,5644.37,oil_transformer_14,41,2015-09-21
+oil_14_transformer_14_1004_0,Volve,transformer,15/9-F-14,14,1004,0,evaluation,5644.37,oil_transformer_14,50,2015-09-21
+oil_14_transformer_14_1005_0,Volve,transformer,15/9-F-14,14,1005,0,evaluation,5644.37,oil_transformer_14,101,2015-09-21
+oil_1C_transformer_14_1001_0,Volve,transformer,15/9-F-1 C,14,1001,0,evaluation,1549.81,oil_transformer_14,292,2015-12-12
+oil_1C_transformer_14_1002_0,Volve,transformer,15/9-F-1 C,14,1002,0,evaluation,1549.81,oil_transformer_14,276,2015-12-12
+oil_1C_transformer_14_1003_0,Volve,transformer,15/9-F-1 C,14,1003,0,evaluation,1549.81,oil_transformer_14,276,2015-12-12
+oil_1C_transformer_14_1004_0,Volve,transformer,15/9-F-1 C,14,1004,0,evaluation,1549.81,oil_transformer_14,300,2015-12-12
+oil_1C_transformer_14_1005_0,Volve,transformer,15/9-F-1 C,14,1005,0,evaluation,1549.81,oil_transformer_14,32,2015-12-12
+oil_11_lstm_14_1001_0,Volve,lstm,15/9-F-11,14,1001,0,evaluation,2064.61,oil_lstm_14,191,2016-03-28
+oil_11_lstm_14_1002_0,Volve,lstm,15/9-F-11,14,1002,0,evaluation,2064.61,oil_lstm_14,52,2016-03-28
+oil_11_lstm_14_1003_0,Volve,lstm,15/9-F-11,14,1003,0,evaluation,2064.61,oil_lstm_14,52,2016-03-28
+oil_11_lstm_14_1004_0,Volve,lstm,15/9-F-11,14,1004,0,evaluation,2064.61,oil_lstm_14,136,2016-03-28
+oil_11_lstm_14_1005_0,Volve,lstm,15/9-F-11,14,1005,0,evaluation,2064.61,oil_lstm_14,152,2016-03-28
+oil_12_lstm_14_1001_0,Volve,lstm,15/9-F-12,14,1001,0,evaluation,5901.84,oil_lstm_14,99,2015-09-21
+oil_12_lstm_14_1002_0,Volve,lstm,15/9-F-12,14,1002,0,evaluation,5901.84,oil_lstm_14,133,2015-09-21
+oil_12_lstm_14_1003_0,Volve,lstm,15/9-F-12,14,1003,0,evaluation,5901.84,oil_lstm_14,117,2015-09-21
+oil_12_lstm_14_1004_0,Volve,lstm,15/9-F-12,14,1004,0,evaluation,5901.84,oil_lstm_14,107,2015-09-21
+oil_12_lstm_14_1005_0,Volve,lstm,15/9-F-12,14,1005,0,evaluation,5901.84,oil_lstm_14,84,2015-09-21
+oil_14_lstm_14_1001_0,Volve,lstm,15/9-F-14,14,1001,0,evaluation,5644.37,oil_lstm_14,181,2015-09-21
+oil_14_lstm_14_1002_0,Volve,lstm,15/9-F-14,14,1002,0,evaluation,5644.37,oil_lstm_14,134,2015-09-21
+oil_14_lstm_14_1003_0,Volve,lstm,15/9-F-14,14,1003,0,evaluation,5644.37,oil_lstm_14,59,2015-09-21
+oil_14_lstm_14_1004_0,Volve,lstm,15/9-F-14,14,1004,0,evaluation,5644.37,oil_lstm_14,202,2015-09-21
+oil_14_lstm_14_1005_0,Volve,lstm,15/9-F-14,14,1005,0,evaluation,5644.37,oil_lstm_14,64,2015-09-21
+oil_1C_lstm_14_1001_0,Volve,lstm,15/9-F-1 C,14,1001,0,evaluation,1549.81,oil_lstm_14,165,2015-12-12
+oil_1C_lstm_14_1002_0,Volve,lstm,15/9-F-1 C,14,1002,0,evaluation,1549.81,oil_lstm_14,235,2015-12-12
+oil_1C_lstm_14_1003_0,Volve,lstm,15/9-F-1 C,14,1003,0,evaluation,1549.81,oil_lstm_14,97,2015-12-12
+oil_1C_lstm_14_1004_0,Volve,lstm,15/9-F-1 C,14,1004,0,evaluation,1549.81,oil_lstm_14,177,2015-12-12
+oil_1C_lstm_14_1005_0,Volve,lstm,15/9-F-1 C,14,1005,0,evaluation,1549.81,oil_lstm_14,80,2015-12-12
+oil_11_xgboost_14_1001_0,Volve,xgboost,15/9-F-11,14,1001,0,evaluation,2064.61,oil_xgboost_14,,2016-03-28
+oil_11_xgboost_14_1002_0,Volve,xgboost,15/9-F-11,14,1002,0,evaluation,2064.61,oil_xgboost_14,,2016-03-28
+oil_11_xgboost_14_1003_0,Volve,xgboost,15/9-F-11,14,1003,0,evaluation,2064.61,oil_xgboost_14,,2016-03-28
+oil_11_xgboost_14_1004_0,Volve,xgboost,15/9-F-11,14,1004,0,evaluation,2064.61,oil_xgboost_14,,2016-03-28
+oil_11_xgboost_14_1005_0,Volve,xgboost,15/9-F-11,14,1005,0,evaluation,2064.61,oil_xgboost_14,,2016-03-28
+oil_12_xgboost_14_1001_0,Volve,xgboost,15/9-F-12,14,1001,0,evaluation,5901.84,oil_xgboost_14,,2015-09-21
+oil_12_xgboost_14_1002_0,Volve,xgboost,15/9-F-12,14,1002,0,evaluation,5901.84,oil_xgboost_14,,2015-09-21
+oil_12_xgboost_14_1003_0,Volve,xgboost,15/9-F-12,14,1003,0,evaluation,5901.84,oil_xgboost_14,,2015-09-21
+oil_12_xgboost_14_1004_0,Volve,xgboost,15/9-F-12,14,1004,0,evaluation,5901.84,oil_xgboost_14,,2015-09-21
+oil_12_xgboost_14_1005_0,Volve,xgboost,15/9-F-12,14,1005,0,evaluation,5901.84,oil_xgboost_14,,2015-09-21
+oil_14_xgboost_14_1001_0,Volve,xgboost,15/9-F-14,14,1001,0,evaluation,5644.37,oil_xgboost_14,,2015-09-21
+oil_14_xgboost_14_1002_0,Volve,xgboost,15/9-F-14,14,1002,0,evaluation,5644.37,oil_xgboost_14,,2015-09-21
+oil_14_xgboost_14_1003_0,Volve,xgboost,15/9-F-14,14,1003,0,evaluation,5644.37,oil_xgboost_14,,2015-09-21
+oil_14_xgboost_14_1004_0,Volve,xgboost,15/9-F-14,14,1004,0,evaluation,5644.37,oil_xgboost_14,,2015-09-21
+oil_14_xgboost_14_1005_0,Volve,xgboost,15/9-F-14,14,1005,0,evaluation,5644.37,oil_xgboost_14,,2015-09-21
+oil_1C_xgboost_14_1001_0,Volve,xgboost,15/9-F-1 C,14,1001,0,evaluation,1549.81,oil_xgboost_14,,2015-12-12
+oil_1C_xgboost_14_1002_0,Volve,xgboost,15/9-F-1 C,14,1002,0,evaluation,1549.81,oil_xgboost_14,,2015-12-12
+oil_1C_xgboost_14_1003_0,Volve,xgboost,15/9-F-1 C,14,1003,0,evaluation,1549.81,oil_xgboost_14,,2015-12-12
+oil_1C_xgboost_14_1004_0,Volve,xgboost,15/9-F-1 C,14,1004,0,evaluation,1549.81,oil_xgboost_14,,2015-12-12
+oil_1C_xgboost_14_1005_0,Volve,xgboost,15/9-F-1 C,14,1005,0,evaluation,1549.81,oil_xgboost_14,,2015-12-12
+wind_T01_lstm_1_101_0,Hill of Towie,lstm,T01,1,101,0,evaluation,815.9063226054228,wind_lstm_1,100,
+wind_T11_lstm_1_101_0,Hill of Towie,lstm,T11,1,101,0,evaluation,852.7859696880465,wind_lstm_1,100,
+wind_T21_lstm_1_101_0,Hill of Towie,lstm,T21,1,101,0,evaluation,847.8243068956391,wind_lstm_1,100,
+wind_T01_lstm_1_202_0,Hill of Towie,lstm,T01,1,202,0,evaluation,815.9063226054228,wind_lstm_1,100,
+wind_T11_lstm_1_202_0,Hill of Towie,lstm,T11,1,202,0,evaluation,852.7859696880465,wind_lstm_1,100,
+wind_T21_lstm_1_202_0,Hill of Towie,lstm,T21,1,202,0,evaluation,847.8243068956391,wind_lstm_1,100,
+wind_T01_lstm_1_303_0,Hill of Towie,lstm,T01,1,303,0,evaluation,815.9063226054228,wind_lstm_1,100,
+wind_T11_lstm_1_303_0,Hill of Towie,lstm,T11,1,303,0,evaluation,852.7859696880465,wind_lstm_1,100,
+wind_T21_lstm_1_303_0,Hill of Towie,lstm,T21,1,303,0,evaluation,847.8243068956391,wind_lstm_1,100,
+wind_T01_lstm_6_101_0,Hill of Towie,lstm,T01,6,101,0,evaluation,816.264094555178,wind_lstm_6,50,
+wind_T11_lstm_6_101_0,Hill of Towie,lstm,T11,6,101,0,evaluation,852.7984871245238,wind_lstm_6,50,
+wind_T21_lstm_6_101_0,Hill of Towie,lstm,T21,6,101,0,evaluation,848.1662719839732,wind_lstm_6,50,
+wind_T01_lstm_6_202_0,Hill of Towie,lstm,T01,6,202,0,evaluation,816.264094555178,wind_lstm_6,50,
+wind_T11_lstm_6_202_0,Hill of Towie,lstm,T11,6,202,0,evaluation,852.7984871245238,wind_lstm_6,50,
+wind_T21_lstm_6_202_0,Hill of Towie,lstm,T21,6,202,0,evaluation,848.1662719839732,wind_lstm_6,50,
+wind_T01_lstm_6_303_0,Hill of Towie,lstm,T01,6,303,0,evaluation,816.264094555178,wind_lstm_6,50,
+wind_T11_lstm_6_303_0,Hill of Towie,lstm,T11,6,303,0,evaluation,852.7984871245238,wind_lstm_6,50,
+wind_T21_lstm_6_303_0,Hill of Towie,lstm,T21,6,303,0,evaluation,848.1662719839732,wind_lstm_6,50,
+wind_T01_transformer_1_101_0,Hill of Towie,transformer,T01,1,101,0,evaluation,815.9063226054228,wind_transformer_1,50,
+wind_T11_transformer_1_101_0,Hill of Towie,transformer,T11,1,101,0,evaluation,852.7859696880465,wind_transformer_1,50,
+wind_T21_transformer_1_101_0,Hill of Towie,transformer,T21,1,101,0,evaluation,847.8243068956391,wind_transformer_1,50,
+wind_T01_transformer_1_202_0,Hill of Towie,transformer,T01,1,202,0,evaluation,815.9063226054228,wind_transformer_1,50,
+wind_T11_transformer_1_202_0,Hill of Towie,transformer,T11,1,202,0,evaluation,852.7859696880465,wind_transformer_1,50,
+wind_T21_transformer_1_202_0,Hill of Towie,transformer,T21,1,202,0,evaluation,847.8243068956391,wind_transformer_1,50,
+wind_T01_transformer_1_303_0,Hill of Towie,transformer,T01,1,303,0,evaluation,815.9063226054228,wind_transformer_1,50,
+wind_T11_transformer_1_303_0,Hill of Towie,transformer,T11,1,303,0,evaluation,852.7859696880465,wind_transformer_1,50,
+wind_T21_transformer_1_303_0,Hill of Towie,transformer,T21,1,303,0,evaluation,847.8243068956391,wind_transformer_1,50,
+wind_T01_transformer_6_101_0,Hill of Towie,transformer,T01,6,101,0,evaluation,816.264094555178,wind_transformer_6,25,
+wind_T11_transformer_6_101_0,Hill of Towie,transformer,T11,6,101,0,evaluation,852.7984871245238,wind_transformer_6,25,
+wind_T21_transformer_6_101_0,Hill of Towie,transformer,T21,6,101,0,evaluation,848.1662719839732,wind_transformer_6,25,
+wind_T01_transformer_6_202_0,Hill of Towie,transformer,T01,6,202,0,evaluation,816.264094555178,wind_transformer_6,25,
+wind_T11_transformer_6_202_0,Hill of Towie,transformer,T11,6,202,0,evaluation,852.7984871245238,wind_transformer_6,25,
+wind_T21_transformer_6_202_0,Hill of Towie,transformer,T21,6,202,0,evaluation,848.1662719839732,wind_transformer_6,25,
+wind_T01_transformer_6_303_0,Hill of Towie,transformer,T01,6,303,0,evaluation,816.264094555178,wind_transformer_6,25,
+wind_T11_transformer_6_303_0,Hill of Towie,transformer,T11,6,303,0,evaluation,852.7984871245238,wind_transformer_6,25,
+wind_T21_transformer_6_303_0,Hill of Towie,transformer,T21,6,303,0,evaluation,848.1662719839732,wind_transformer_6,25,
+wind_T01_xgboost_1_101_0,Hill of Towie,xgboost,T01,1,101,0,evaluation,815.9063226054228,wind_xgboost_1,100,
+wind_T11_xgboost_1_101_0,Hill of Towie,xgboost,T11,1,101,0,evaluation,852.7859696880465,wind_xgboost_1,100,
+wind_T21_xgboost_1_101_0,Hill of Towie,xgboost,T21,1,101,0,evaluation,847.8243068956391,wind_xgboost_1,100,
+wind_T01_xgboost_1_202_0,Hill of Towie,xgboost,T01,1,202,0,evaluation,815.9063226054228,wind_xgboost_1,100,
+wind_T11_xgboost_1_202_0,Hill of Towie,xgboost,T11,1,202,0,evaluation,852.7859696880465,wind_xgboost_1,100,
+wind_T21_xgboost_1_202_0,Hill of Towie,xgboost,T21,1,202,0,evaluation,847.8243068956391,wind_xgboost_1,100,
+wind_T01_xgboost_1_303_0,Hill of Towie,xgboost,T01,1,303,0,evaluation,815.9063226054228,wind_xgboost_1,100,
+wind_T11_xgboost_1_303_0,Hill of Towie,xgboost,T11,1,303,0,evaluation,852.7859696880465,wind_xgboost_1,100,
+wind_T21_xgboost_1_303_0,Hill of Towie,xgboost,T21,1,303,0,evaluation,847.8243068956391,wind_xgboost_1,100,
+wind_T01_xgboost_6_101_0,Hill of Towie,xgboost,T01,6,101,0,evaluation,816.264094555178,wind_xgboost_6,50,
+wind_T11_xgboost_6_101_0,Hill of Towie,xgboost,T11,6,101,0,evaluation,852.7984871245238,wind_xgboost_6,50,
+wind_T21_xgboost_6_101_0,Hill of Towie,xgboost,T21,6,101,0,evaluation,848.1662719839732,wind_xgboost_6,50,
+wind_T01_xgboost_6_202_0,Hill of Towie,xgboost,T01,6,202,0,evaluation,816.264094555178,wind_xgboost_6,50,
+wind_T11_xgboost_6_202_0,Hill of Towie,xgboost,T11,6,202,0,evaluation,852.7984871245238,wind_xgboost_6,50,
+wind_T21_xgboost_6_202_0,Hill of Towie,xgboost,T21,6,202,0,evaluation,848.1662719839732,wind_xgboost_6,50,
+wind_T01_xgboost_6_303_0,Hill of Towie,xgboost,T01,6,303,0,evaluation,816.264094555178,wind_xgboost_6,50,
+wind_T11_xgboost_6_303_0,Hill of Towie,xgboost,T11,6,303,0,evaluation,852.7984871245238,wind_xgboost_6,50,
+wind_T21_xgboost_6_303_0,Hill of Towie,xgboost,T21,6,303,0,evaluation,848.1662719839732,wind_xgboost_6,50,

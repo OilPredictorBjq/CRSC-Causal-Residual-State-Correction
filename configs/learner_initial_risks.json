@@ -1,0 +1,4439 @@
+[
+  {
+    "dataset": "Hill of Towie",
+    "model": "lstm",
+    "site": "T01",
+    "seed": 101,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.004424205924528703,
+      -0.0074791370427521224,
+      -0.009231610032057372,
+      -0.00961873304855945
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "lstm",
+    "site": "T01",
+    "seed": 101,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.004663478131254416,
+      -0.007079639653074915,
+      -0.00723399245567382,
+      -0.00518731235470689
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "lstm",
+    "site": "T01",
+    "seed": 202,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.004424205924528703,
+      -0.0074791370427521224,
+      -0.009231610032057372,
+      -0.00961873304855945
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "lstm",
+    "site": "T01",
+    "seed": 202,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.004663478131254416,
+      -0.007079639653074915,
+      -0.00723399245567382,
+      -0.00518731235470689
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "lstm",
+    "site": "T01",
+    "seed": 303,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.004424205924528703,
+      -0.0074791370427521224,
+      -0.009231610032057372,
+      -0.00961873304855945
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "lstm",
+    "site": "T01",
+    "seed": 303,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.004663478131254416,
+      -0.007079639653074915,
+      -0.00723399245567382,
+      -0.00518731235470689
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "lstm",
+    "site": "T11",
+    "seed": 101,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.00534920351958586,
+      -0.009568749681892934,
+      -0.012675356943839694,
+      -0.014683701020330703
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "lstm",
+    "site": "T11",
+    "seed": 101,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.007410726403282604,
+      -0.011468207470202283,
+      -0.01229515759082074,
+      -0.010042125626355322
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "lstm",
+    "site": "T11",
+    "seed": 202,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.00534920351958586,
+      -0.009568749681892934,
+      -0.012675356943839694,
+      -0.014683701020330703
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "lstm",
+    "site": "T11",
+    "seed": 202,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.007410726403282604,
+      -0.011468207470202283,
+      -0.01229515759082074,
+      -0.010042125626355322
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "lstm",
+    "site": "T11",
+    "seed": 303,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.00534920351958586,
+      -0.009568749681892934,
+      -0.012675356943839694,
+      -0.014683701020330703
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "lstm",
+    "site": "T11",
+    "seed": 303,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.007410726403282604,
+      -0.011468207470202283,
+      -0.01229515759082074,
+      -0.010042125626355322
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "lstm",
+    "site": "T21",
+    "seed": 101,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.013150194852585348,
+      -0.024601125718330712,
+      -0.03435981278001871,
+      -0.042435939967211574
+    ],
+    "prior_units": 3,
+    "prior_records": 2913,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "lstm",
+    "site": "T21",
+    "seed": 101,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0166437722195345,
+      -0.02757264258353113,
+      -0.03293943683723516,
+      -0.03303115095524323
+    ],
+    "prior_units": 3,
+    "prior_records": 2913,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "lstm",
+    "site": "T21",
+    "seed": 202,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.013150194852585348,
+      -0.024601125718330712,
+      -0.03435981278001871,
+      -0.042435939967211574
+    ],
+    "prior_units": 3,
+    "prior_records": 2913,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "lstm",
+    "site": "T21",
+    "seed": 202,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0166437722195345,
+      -0.02757264258353113,
+      -0.03293943683723516,
+      -0.03303115095524323
+    ],
+    "prior_units": 3,
+    "prior_records": 2913,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "lstm",
+    "site": "T21",
+    "seed": 303,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.013150194852585348,
+      -0.024601125718330712,
+      -0.03435981278001871,
+      -0.042435939967211574
+    ],
+    "prior_units": 3,
+    "prior_records": 2913,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "lstm",
+    "site": "T21",
+    "seed": 303,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0166437722195345,
+      -0.02757264258353113,
+      -0.03293943683723516,
+      -0.03303115095524323
+    ],
+    "prior_units": 3,
+    "prior_records": 2913,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "transformer",
+    "site": "T01",
+    "seed": 101,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.005418093007624557,
+      -0.008876436675566465,
+      -0.010498751968112424,
+      -0.010312696373265135
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "transformer",
+    "site": "T01",
+    "seed": 101,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.005123830739307435,
+      -0.0072047295158782845,
+      -0.006401415455080076,
+      -0.002834895596095939
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "transformer",
+    "site": "T01",
+    "seed": 202,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.005418093007624557,
+      -0.008876436675566465,
+      -0.010498751968112424,
+      -0.010312696373265135
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "transformer",
+    "site": "T01",
+    "seed": 202,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.005123830739307435,
+      -0.0072047295158782845,
+      -0.006401415455080076,
+      -0.002834895596095939
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "transformer",
+    "site": "T01",
+    "seed": 303,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.005418093007624557,
+      -0.008876436675566465,
+      -0.010498751968112424,
+      -0.010312696373265135
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "transformer",
+    "site": "T01",
+    "seed": 303,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.005123830739307435,
+      -0.0072047295158782845,
+      -0.006401415455080076,
+      -0.002834895596095939
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "transformer",
+    "site": "T11",
+    "seed": 101,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0062591909029337915,
+      -0.009796458141417733,
+      -0.01068343101201396,
+      -0.009069264601510132
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "transformer",
+    "site": "T11",
+    "seed": 101,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.004555161720883661,
+      -0.00581336302763689,
+      -0.003908698267701612,
+      0.0010032250552635211
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "transformer",
+    "site": "T11",
+    "seed": 202,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0062591909029337915,
+      -0.009796458141417733,
+      -0.01068343101201396,
+      -0.009069264601510132
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "transformer",
+    "site": "T11",
+    "seed": 202,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.004555161720883661,
+      -0.00581336302763689,
+      -0.003908698267701612,
+      0.0010032250552635211
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "transformer",
+    "site": "T11",
+    "seed": 303,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0062591909029337915,
+      -0.009796458141417733,
+      -0.01068343101201396,
+      -0.009069264601510132
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "transformer",
+    "site": "T11",
+    "seed": 303,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.004555161720883661,
+      -0.00581336302763689,
+      -0.003908698267701612,
+      0.0010032250552635211
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "transformer",
+    "site": "T21",
+    "seed": 101,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.009120262800902975,
+      -0.01609472948129817,
+      -0.02098636581534799,
+      -0.023867040584691756
+    ],
+    "prior_units": 3,
+    "prior_records": 2913,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "transformer",
+    "site": "T21",
+    "seed": 101,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.010021592696436836,
+      -0.016052866673088882,
+      -0.01826915903251921,
+      -0.016940108183333455
+    ],
+    "prior_units": 3,
+    "prior_records": 2913,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "transformer",
+    "site": "T21",
+    "seed": 202,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.009120262800902975,
+      -0.01609472948129817,
+      -0.02098636581534799,
+      -0.023867040584691756
+    ],
+    "prior_units": 3,
+    "prior_records": 2913,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "transformer",
+    "site": "T21",
+    "seed": 202,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.010021592696436836,
+      -0.016052866673088882,
+      -0.01826915903251921,
+      -0.016940108183333455
+    ],
+    "prior_units": 3,
+    "prior_records": 2913,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "transformer",
+    "site": "T21",
+    "seed": 303,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.009120262800902975,
+      -0.01609472948129817,
+      -0.02098636581534799,
+      -0.023867040584691756
+    ],
+    "prior_units": 3,
+    "prior_records": 2913,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "transformer",
+    "site": "T21",
+    "seed": 303,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.010021592696436836,
+      -0.016052866673088882,
+      -0.01826915903251921,
+      -0.016940108183333455
+    ],
+    "prior_units": 3,
+    "prior_records": 2913,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "xgboost",
+    "site": "T01",
+    "seed": 101,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0014162798542804585,
+      -0.0022911298300393105,
+      -0.002624549927276554,
+      -0.0024165401459921806
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "xgboost",
+    "site": "T01",
+    "seed": 101,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0024215717521203217,
+      -0.0034304697000544383,
+      -0.003026693843802346,
+      -0.00121024418336405
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "xgboost",
+    "site": "T01",
+    "seed": 202,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0014162798542804585,
+      -0.0022911298300393105,
+      -0.002624549927276554,
+      -0.0024165401459921806
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "xgboost",
+    "site": "T01",
+    "seed": 202,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0024215717521203217,
+      -0.0034304697000544383,
+      -0.003026693843802346,
+      -0.00121024418336405
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "xgboost",
+    "site": "T01",
+    "seed": 303,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0014162798542804585,
+      -0.0022911298300393105,
+      -0.002624549927276554,
+      -0.0024165401459921806
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "xgboost",
+    "site": "T01",
+    "seed": 303,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0024215717521203217,
+      -0.0034304697000544383,
+      -0.003026693843802346,
+      -0.00121024418336405
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "xgboost",
+    "site": "T11",
+    "seed": 101,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0006119242945971248,
+      -0.0008791751331536857,
+      -0.0008017525156696839,
+      -0.00037965644214511953
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "xgboost",
+    "site": "T11",
+    "seed": 101,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.002284868389039237,
+      -0.0030191267684977225,
+      -0.0022027751383754623,
+      8.974562309099802e-05
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "xgboost",
+    "site": "T11",
+    "seed": 202,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0006119242945971248,
+      -0.0008791751331536857,
+      -0.0008017525156696839,
+      -0.00037965644214511953
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "xgboost",
+    "site": "T11",
+    "seed": 202,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.002284868389039237,
+      -0.0030191267684977225,
+      -0.0022027751383754623,
+      8.974562309099802e-05
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "xgboost",
+    "site": "T11",
+    "seed": 303,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0006119242945971248,
+      -0.0008791751331536857,
+      -0.0008017525156696839,
+      -0.00037965644214511953
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "xgboost",
+    "site": "T11",
+    "seed": 303,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.002284868389039237,
+      -0.0030191267684977225,
+      -0.0022027751383754623,
+      8.974562309099802e-05
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "xgboost",
+    "site": "T21",
+    "seed": 101,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.003707831809722829,
+      -0.006821956591237559,
+      -0.009342374344544198,
+      -0.011269085069642748
+    ],
+    "prior_units": 3,
+    "prior_records": 2913,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "xgboost",
+    "site": "T21",
+    "seed": 101,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.006999951419792147,
+      -0.012211317648173894,
+      -0.015634098685145235,
+      -0.017268294530706194
+    ],
+    "prior_units": 3,
+    "prior_records": 2913,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "xgboost",
+    "site": "T21",
+    "seed": 202,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.003707831809722829,
+      -0.006821956591237559,
+      -0.009342374344544198,
+      -0.011269085069642748
+    ],
+    "prior_units": 3,
+    "prior_records": 2913,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "xgboost",
+    "site": "T21",
+    "seed": 202,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.006999951419792147,
+      -0.012211317648173894,
+      -0.015634098685145235,
+      -0.017268294530706194
+    ],
+    "prior_units": 3,
+    "prior_records": 2913,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "xgboost",
+    "site": "T21",
+    "seed": 303,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.003707831809722829,
+      -0.006821956591237559,
+      -0.009342374344544198,
+      -0.011269085069642748
+    ],
+    "prior_units": 3,
+    "prior_records": 2913,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "xgboost",
+    "site": "T21",
+    "seed": 303,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.006999951419792147,
+      -0.012211317648173894,
+      -0.015634098685145235,
+      -0.017268294530706194
+    ],
+    "prior_units": 3,
+    "prior_records": 2913,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-1 C",
+    "seed": 1001,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0003426524620719614,
+      -0.0005746508591174653,
+      -0.0007028638460705738,
+      -0.0007262183493334313
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-1 C",
+    "seed": 1001,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.00039341028934094233,
+      -0.0007291165603356474,
+      -0.0010048311283671683,
+      -0.0012217020829640602
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-1 C",
+    "seed": 1002,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0003426524620719614,
+      -0.0005746508591174653,
+      -0.0007028638460705738,
+      -0.0007262183493334313
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-1 C",
+    "seed": 1002,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.00039341028934094233,
+      -0.0007291165603356474,
+      -0.0010048311283671683,
+      -0.0012217020829640602
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-1 C",
+    "seed": 1003,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0003426524620719614,
+      -0.0005746508591174653,
+      -0.0007028638460705738,
+      -0.0007262183493334313
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-1 C",
+    "seed": 1003,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.00039341028934094233,
+      -0.0007291165603356474,
+      -0.0010048311283671683,
+      -0.0012217020829640602
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-1 C",
+    "seed": 1004,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0003426524620719614,
+      -0.0005746508591174653,
+      -0.0007028638460705738,
+      -0.0007262183493334313
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-1 C",
+    "seed": 1004,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.00039341028934094233,
+      -0.0007291165603356474,
+      -0.0010048311283671683,
+      -0.0012217020829640602
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-1 C",
+    "seed": 1005,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0003426524620719614,
+      -0.0005746508591174653,
+      -0.0007028638460705738,
+      -0.0007262183493334313
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-1 C",
+    "seed": 1005,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.00039341028934094233,
+      -0.0007291165603356474,
+      -0.0010048311283671683,
+      -0.0012217020829640602
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-11",
+    "seed": 1001,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      0.0023450629813878705,
+      0.0055904609792778144,
+      0.009678310739651204,
+      0.014418809554999893
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-11",
+    "seed": 1001,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0004100251399176117,
+      0.0004459779785298522,
+      0.0025680093553423888,
+      0.0059560689905199995
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-11",
+    "seed": 1002,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      0.0023450629813878705,
+      0.0055904609792778144,
+      0.009678310739651204,
+      0.014418809554999893
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-11",
+    "seed": 1002,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0004100251399176117,
+      0.0004459779785298522,
+      0.0025680093553423888,
+      0.0059560689905199995
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-11",
+    "seed": 1003,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      0.0023450629813878705,
+      0.0055904609792778144,
+      0.009678310739651204,
+      0.014418809554999893
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-11",
+    "seed": 1003,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0004100251399176117,
+      0.0004459779785298522,
+      0.0025680093553423888,
+      0.0059560689905199995
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-11",
+    "seed": 1004,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      0.0023450629813878705,
+      0.0055904609792778144,
+      0.009678310739651204,
+      0.014418809554999893
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-11",
+    "seed": 1004,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0004100251399176117,
+      0.0004459779785298522,
+      0.0025680093553423888,
+      0.0059560689905199995
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-11",
+    "seed": 1005,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      0.0023450629813878705,
+      0.0055904609792778144,
+      0.009678310739651204,
+      0.014418809554999893
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-11",
+    "seed": 1005,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0004100251399176117,
+      0.0004459779785298522,
+      0.0025680093553423888,
+      0.0059560689905199995
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-12",
+    "seed": 1001,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      1.3025748770763662e-05,
+      3.736551698304799e-05,
+      7.26865561589084e-05,
+      0.00011905380076210003
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-12",
+    "seed": 1001,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      2.3711289003010396e-06,
+      1.1609505390806645e-05,
+      2.7518813680863542e-05,
+      4.914842724363349e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-12",
+    "seed": 1002,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      1.3025748770763662e-05,
+      3.736551698304799e-05,
+      7.26865561589084e-05,
+      0.00011905380076210003
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-12",
+    "seed": 1002,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      2.3711289003010396e-06,
+      1.1609505390806645e-05,
+      2.7518813680863542e-05,
+      4.914842724363349e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-12",
+    "seed": 1003,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      1.3025748770763662e-05,
+      3.736551698304799e-05,
+      7.26865561589084e-05,
+      0.00011905380076210003
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-12",
+    "seed": 1003,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      2.3711289003010396e-06,
+      1.1609505390806645e-05,
+      2.7518813680863542e-05,
+      4.914842724363349e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-12",
+    "seed": 1004,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      1.3025748770763662e-05,
+      3.736551698304799e-05,
+      7.26865561589084e-05,
+      0.00011905380076210003
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-12",
+    "seed": 1004,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      2.3711289003010396e-06,
+      1.1609505390806645e-05,
+      2.7518813680863542e-05,
+      4.914842724363349e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-12",
+    "seed": 1005,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      1.3025748770763662e-05,
+      3.736551698304799e-05,
+      7.26865561589084e-05,
+      0.00011905380076210003
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-12",
+    "seed": 1005,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      2.3711289003010396e-06,
+      1.1609505390806645e-05,
+      2.7518813680863542e-05,
+      4.914842724363349e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-14",
+    "seed": 1001,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -1.931689019637284e-05,
+      -2.24830660945388e-05,
+      -6.458396212354253e-06,
+      2.489295097086731e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-14",
+    "seed": 1001,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -7.479780903660081e-05,
+      -0.0001061285791168621,
+      -8.940811056905354e-05,
+      -3.53669093160891e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-14",
+    "seed": 1002,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -1.931689019637284e-05,
+      -2.24830660945388e-05,
+      -6.458396212354253e-06,
+      2.489295097086731e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-14",
+    "seed": 1002,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -7.479780903660081e-05,
+      -0.0001061285791168621,
+      -8.940811056905354e-05,
+      -3.53669093160891e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-14",
+    "seed": 1003,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -1.931689019637284e-05,
+      -2.24830660945388e-05,
+      -6.458396212354253e-06,
+      2.489295097086731e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-14",
+    "seed": 1003,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -7.479780903660081e-05,
+      -0.0001061285791168621,
+      -8.940811056905354e-05,
+      -3.53669093160891e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-14",
+    "seed": 1004,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -1.931689019637284e-05,
+      -2.24830660945388e-05,
+      -6.458396212354253e-06,
+      2.489295097086731e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-14",
+    "seed": 1004,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -7.479780903660081e-05,
+      -0.0001061285791168621,
+      -8.940811056905354e-05,
+      -3.53669093160891e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-14",
+    "seed": 1005,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -1.931689019637284e-05,
+      -2.24830660945388e-05,
+      -6.458396212354253e-06,
+      2.489295097086731e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-14",
+    "seed": 1005,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -7.479780903660081e-05,
+      -0.0001061285791168621,
+      -8.940811056905354e-05,
+      -3.53669093160891e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-1 C",
+    "seed": 1001,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      5.60308815071162e-05,
+      0.00019521504211026042,
+      0.0003583321258901711,
+      0.0005245027179664337
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-1 C",
+    "seed": 1001,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0002373688456104597,
+      -0.0004146272349106764,
+      -0.0005324743377270794,
+      -0.0005916340581039647
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-1 C",
+    "seed": 1002,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      5.60308815071162e-05,
+      0.00019521504211026042,
+      0.0003583321258901711,
+      0.0005245027179664337
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-1 C",
+    "seed": 1002,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0002373688456104597,
+      -0.0004146272349106764,
+      -0.0005324743377270794,
+      -0.0005916340581039647
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-1 C",
+    "seed": 1003,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      5.60308815071162e-05,
+      0.00019521504211026042,
+      0.0003583321258901711,
+      0.0005245027179664337
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-1 C",
+    "seed": 1003,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0002373688456104597,
+      -0.0004146272349106764,
+      -0.0005324743377270794,
+      -0.0005916340581039647
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-1 C",
+    "seed": 1004,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      5.60308815071162e-05,
+      0.00019521504211026042,
+      0.0003583321258901711,
+      0.0005245027179664337
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-1 C",
+    "seed": 1004,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0002373688456104597,
+      -0.0004146272349106764,
+      -0.0005324743377270794,
+      -0.0005916340581039647
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-1 C",
+    "seed": 1005,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      5.60308815071162e-05,
+      0.00019521504211026042,
+      0.0003583321258901711,
+      0.0005245027179664337
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-1 C",
+    "seed": 1005,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0002373688456104597,
+      -0.0004146272349106764,
+      -0.0005324743377270794,
+      -0.0005916340581039647
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-11",
+    "seed": 1001,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      0.00545498493696545,
+      0.010966203793293902,
+      0.015872328889878808,
+      0.021335781964635227
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-11",
+    "seed": 1001,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      0.0042383248662368435,
+      0.009032123486434543,
+      0.012993589541498532,
+      0.016889979869114464
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-11",
+    "seed": 1002,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      0.00545498493696545,
+      0.010966203793293902,
+      0.015872328889878808,
+      0.021335781964635227
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-11",
+    "seed": 1002,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      0.0042383248662368435,
+      0.009032123486434543,
+      0.012993589541498532,
+      0.016889979869114464
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-11",
+    "seed": 1003,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      0.00545498493696545,
+      0.010966203793293902,
+      0.015872328889878808,
+      0.021335781964635227
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-11",
+    "seed": 1003,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      0.0042383248662368435,
+      0.009032123486434543,
+      0.012993589541498532,
+      0.016889979869114464
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-11",
+    "seed": 1004,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      0.00545498493696545,
+      0.010966203793293902,
+      0.015872328889878808,
+      0.021335781964635227
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-11",
+    "seed": 1004,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      0.0042383248662368435,
+      0.009032123486434543,
+      0.012993589541498532,
+      0.016889979869114464
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-11",
+    "seed": 1005,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      0.00545498493696545,
+      0.010966203793293902,
+      0.015872328889878808,
+      0.021335781964635227
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-11",
+    "seed": 1005,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      0.0042383248662368435,
+      0.009032123486434543,
+      0.012993589541498532,
+      0.016889979869114464
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-12",
+    "seed": 1001,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -4.103736578792509e-06,
+      6.8209521824270486e-06,
+      3.2774066283658665e-05,
+      7.375560572490233e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-12",
+    "seed": 1001,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      3.216207438671012e-06,
+      2.3132376961718572e-05,
+      5.853932953014353e-05,
+      0.0001082987430777835
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-12",
+    "seed": 1002,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -4.103736578792509e-06,
+      6.8209521824270486e-06,
+      3.2774066283658665e-05,
+      7.375560572490233e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-12",
+    "seed": 1002,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      3.216207438671012e-06,
+      2.3132376961718572e-05,
+      5.853932953014353e-05,
+      0.0001082987430777835
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-12",
+    "seed": 1003,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -4.103736578792509e-06,
+      6.8209521824270486e-06,
+      3.2774066283658665e-05,
+      7.375560572490233e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-12",
+    "seed": 1003,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      3.216207438671012e-06,
+      2.3132376961718572e-05,
+      5.853932953014353e-05,
+      0.0001082987430777835
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-12",
+    "seed": 1004,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -4.103736578792509e-06,
+      6.8209521824270486e-06,
+      3.2774066283658665e-05,
+      7.375560572490233e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-12",
+    "seed": 1004,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      3.216207438671012e-06,
+      2.3132376961718572e-05,
+      5.853932953014353e-05,
+      0.0001082987430777835
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-12",
+    "seed": 1005,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -4.103736578792509e-06,
+      6.8209521824270486e-06,
+      3.2774066283658665e-05,
+      7.375560572490233e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-12",
+    "seed": 1005,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      3.216207438671012e-06,
+      2.3132376961718572e-05,
+      5.853932953014353e-05,
+      0.0001082987430777835
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-14",
+    "seed": 1001,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -1.7833193354358576e-05,
+      -3.0863046659344234e-05,
+      -3.908955991495697e-05,
+      -4.251273312119678e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-14",
+    "seed": 1001,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      2.482184557135878e-06,
+      1.61920232597329e-05,
+      4.112951610779108e-05,
+      7.729466310131039e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-14",
+    "seed": 1002,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -1.7833193354358576e-05,
+      -3.0863046659344234e-05,
+      -3.908955991495697e-05,
+      -4.251273312119678e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-14",
+    "seed": 1002,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      2.482184557135878e-06,
+      1.61920232597329e-05,
+      4.112951610779108e-05,
+      7.729466310131039e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-14",
+    "seed": 1003,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -1.7833193354358576e-05,
+      -3.0863046659344234e-05,
+      -3.908955991495697e-05,
+      -4.251273312119678e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-14",
+    "seed": 1003,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      2.482184557135878e-06,
+      1.61920232597329e-05,
+      4.112951610779108e-05,
+      7.729466310131039e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-14",
+    "seed": 1004,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -1.7833193354358576e-05,
+      -3.0863046659344234e-05,
+      -3.908955991495697e-05,
+      -4.251273312119678e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-14",
+    "seed": 1004,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      2.482184557135878e-06,
+      1.61920232597329e-05,
+      4.112951610779108e-05,
+      7.729466310131039e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-14",
+    "seed": 1005,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -1.7833193354358576e-05,
+      -3.0863046659344234e-05,
+      -3.908955991495697e-05,
+      -4.251273312119678e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-14",
+    "seed": 1005,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      2.482184557135878e-06,
+      1.61920232597329e-05,
+      4.112951610779108e-05,
+      7.729466310131039e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-1 C",
+    "seed": 1001,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      0.00036805789799968983,
+      0.0009350039581341498,
+      0.0016662752133667416,
+      0.002518628928510189
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-1 C",
+    "seed": 1001,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      4.511480803175099e-05,
+      0.0003296368032561451,
+      0.0008397979574131213,
+      0.0015409497081214903
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-1 C",
+    "seed": 1002,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      0.00036805789799968983,
+      0.0009350039581341498,
+      0.0016662752133667416,
+      0.002518628928510189
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-1 C",
+    "seed": 1002,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      4.511480803175099e-05,
+      0.0003296368032561451,
+      0.0008397979574131213,
+      0.0015409497081214903
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-1 C",
+    "seed": 1003,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      0.00036805789799968983,
+      0.0009350039581341498,
+      0.0016662752133667416,
+      0.002518628928510189
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-1 C",
+    "seed": 1003,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      4.511480803175099e-05,
+      0.0003296368032561451,
+      0.0008397979574131213,
+      0.0015409497081214903
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-1 C",
+    "seed": 1004,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      0.00036805789799968983,
+      0.0009350039581341498,
+      0.0016662752133667416,
+      0.002518628928510189
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-1 C",
+    "seed": 1004,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      4.511480803175099e-05,
+      0.0003296368032561451,
+      0.0008397979574131213,
+      0.0015409497081214903
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-1 C",
+    "seed": 1005,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      0.00036805789799968983,
+      0.0009350039581341498,
+      0.0016662752133667416,
+      0.002518628928510189
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-1 C",
+    "seed": 1005,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      4.511480803175099e-05,
+      0.0003296368032561451,
+      0.0008397979574131213,
+      0.0015409497081214903
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-11",
+    "seed": 1001,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      0.04407653404981314,
+      0.0947502561308871,
+      0.14632226495987932,
+      0.190669289186821
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-11",
+    "seed": 1001,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.013371716223852614,
+      -0.021384906352918582,
+      -0.025186078902608367,
+      -0.02388027842172834
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-11",
+    "seed": 1002,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      0.04407653404981314,
+      0.0947502561308871,
+      0.14632226495987932,
+      0.190669289186821
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-11",
+    "seed": 1002,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.013371716223852614,
+      -0.021384906352918582,
+      -0.025186078902608367,
+      -0.02388027842172834
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-11",
+    "seed": 1003,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      0.04407653404981314,
+      0.0947502561308871,
+      0.14632226495987932,
+      0.190669289186821
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-11",
+    "seed": 1003,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.013371716223852614,
+      -0.021384906352918582,
+      -0.025186078902608367,
+      -0.02388027842172834
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-11",
+    "seed": 1004,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      0.04407653404981314,
+      0.0947502561308871,
+      0.14632226495987932,
+      0.190669289186821
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-11",
+    "seed": 1004,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.013371716223852614,
+      -0.021384906352918582,
+      -0.025186078902608367,
+      -0.02388027842172834
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-11",
+    "seed": 1005,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      0.04407653404981314,
+      0.0947502561308871,
+      0.14632226495987932,
+      0.190669289186821
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-11",
+    "seed": 1005,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.013371716223852614,
+      -0.021384906352918582,
+      -0.025186078902608367,
+      -0.02388027842172834
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-12",
+    "seed": 1001,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.00013113940398580624,
+      -0.00018660041235761594,
+      -0.0001661777745474347,
+      -7.005991607158636e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-12",
+    "seed": 1001,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -9.614716190706863e-05,
+      -0.00010162780020691777,
+      -1.6680115670441527e-05,
+      0.00015587567834959588
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-12",
+    "seed": 1002,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.00013113940398580624,
+      -0.00018660041235761594,
+      -0.0001661777745474347,
+      -7.005991607158636e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-12",
+    "seed": 1002,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -9.614716190706863e-05,
+      -0.00010162780020691777,
+      -1.6680115670441527e-05,
+      0.00015587567834959588
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-12",
+    "seed": 1003,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.00013113940398580624,
+      -0.00018660041235761594,
+      -0.0001661777745474347,
+      -7.005991607158636e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-12",
+    "seed": 1003,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -9.614716190706863e-05,
+      -0.00010162780020691777,
+      -1.6680115670441527e-05,
+      0.00015587567834959588
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-12",
+    "seed": 1004,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.00013113940398580624,
+      -0.00018660041235761594,
+      -0.0001661777745474347,
+      -7.005991607158636e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-12",
+    "seed": 1004,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -9.614716190706863e-05,
+      -0.00010162780020691777,
+      -1.6680115670441527e-05,
+      0.00015587567834959588
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-12",
+    "seed": 1005,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.00013113940398580624,
+      -0.00018660041235761594,
+      -0.0001661777745474347,
+      -7.005991607158636e-05
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-12",
+    "seed": 1005,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -9.614716190706863e-05,
+      -0.00010162780020691777,
+      -1.6680115670441527e-05,
+      0.00015587567834959588
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-14",
+    "seed": 1001,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.000400733305178626,
+      -0.0007494242304187582,
+      -0.0009960302018957004,
+      -0.0011356190880550785
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-14",
+    "seed": 1001,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0005674458731757849,
+      -0.000960698831112181,
+      -0.0011227596768952088,
+      -0.001064101584368132
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-14",
+    "seed": 1002,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.000400733305178626,
+      -0.0007494242304187582,
+      -0.0009960302018957004,
+      -0.0011356190880550785
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-14",
+    "seed": 1002,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0005674458731757849,
+      -0.000960698831112181,
+      -0.0011227596768952088,
+      -0.001064101584368132
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-14",
+    "seed": 1003,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.000400733305178626,
+      -0.0007494242304187582,
+      -0.0009960302018957004,
+      -0.0011356190880550785
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-14",
+    "seed": 1003,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0005674458731757849,
+      -0.000960698831112181,
+      -0.0011227596768952088,
+      -0.001064101584368132
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-14",
+    "seed": 1004,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.000400733305178626,
+      -0.0007494242304187582,
+      -0.0009960302018957004,
+      -0.0011356190880550785
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-14",
+    "seed": 1004,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0005674458731757849,
+      -0.000960698831112181,
+      -0.0011227596768952088,
+      -0.001064101584368132
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-14",
+    "seed": 1005,
+    "method": "Ridge",
+    "initial_risk": [
+      0.0,
+      -0.000400733305178626,
+      -0.0007494242304187582,
+      -0.0009960302018957004,
+      -0.0011356190880550785
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-14",
+    "seed": 1005,
+    "method": "Rolling Ridge",
+    "initial_risk": [
+      0.0,
+      -0.0005674458731757849,
+      -0.000960698831112181,
+      -0.0011227596768952088,
+      -0.001064101584368132
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "lstm",
+    "site": "T01",
+    "seed": 101,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.0020529750246697297,
+      -0.0026884134511512077,
+      -0.0018927952633629088,
+      0.0003767361201404613
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "lstm",
+    "site": "T01",
+    "seed": 202,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.0020529750246697297,
+      -0.0026884134511512077,
+      -0.0018927952633629088,
+      0.0003767361201404613
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "lstm",
+    "site": "T01",
+    "seed": 303,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.0020529750246697297,
+      -0.0026884134511512077,
+      -0.0018927952633629088,
+      0.0003767361201404613
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "lstm",
+    "site": "T11",
+    "seed": 101,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.0023800603269722906,
+      -0.0024700045525521404,
+      -0.00027379596452400094,
+      0.004017765158791305
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "lstm",
+    "site": "T11",
+    "seed": 202,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.0023800603269722906,
+      -0.0024700045525521404,
+      -0.00027379596452400094,
+      0.004017765158791305
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "lstm",
+    "site": "T11",
+    "seed": 303,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.0023800603269722906,
+      -0.0024700045525521404,
+      -0.00027379596452400094,
+      0.004017765158791305
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "lstm",
+    "site": "T21",
+    "seed": 101,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.011466167970876939,
+      -0.018267022144984907,
+      -0.02043795203624245,
+      -0.01806004451644864
+    ],
+    "prior_units": 3,
+    "prior_records": 2913,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "lstm",
+    "site": "T21",
+    "seed": 202,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.011466167970876939,
+      -0.018267022144984907,
+      -0.02043795203624245,
+      -0.01806004451644864
+    ],
+    "prior_units": 3,
+    "prior_records": 2913,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "lstm",
+    "site": "T21",
+    "seed": 303,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.011466167970876939,
+      -0.018267022144984907,
+      -0.02043795203624245,
+      -0.01806004451644864
+    ],
+    "prior_units": 3,
+    "prior_records": 2913,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "transformer",
+    "site": "T01",
+    "seed": 101,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.0013921370404798097,
+      -0.0006948984421336064,
+      0.0020524635169978252,
+      0.006730315198441461
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "transformer",
+    "site": "T01",
+    "seed": 202,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.0013921370404798097,
+      -0.0006948984421336064,
+      0.0020524635169978252,
+      0.006730315198441461
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "transformer",
+    "site": "T01",
+    "seed": 303,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.0013921370404798097,
+      -0.0006948984421336064,
+      0.0020524635169978252,
+      0.006730315198441461
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "transformer",
+    "site": "T11",
+    "seed": 101,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.0008266780185611089,
+      0.0018498199531611994,
+      0.007912015175448258,
+      0.01723433176761365
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "transformer",
+    "site": "T11",
+    "seed": 202,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.0008266780185611089,
+      0.0018498199531611994,
+      0.007912015175448258,
+      0.01723433176761365
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "transformer",
+    "site": "T11",
+    "seed": 303,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.0008266780185611089,
+      0.0018498199531611994,
+      0.007912015175448258,
+      0.01723433176761365
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "transformer",
+    "site": "T21",
+    "seed": 101,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.007222960772088507,
+      -0.01102004573486202,
+      -0.01151184162632785,
+      -0.008820995155910642
+    ],
+    "prior_units": 3,
+    "prior_records": 2913,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "transformer",
+    "site": "T21",
+    "seed": 202,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.007222960772088507,
+      -0.01102004573486202,
+      -0.01151184162632785,
+      -0.008820995155910642
+    ],
+    "prior_units": 3,
+    "prior_records": 2913,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "transformer",
+    "site": "T21",
+    "seed": 303,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.007222960772088507,
+      -0.01102004573486202,
+      -0.01151184162632785,
+      -0.008820995155910642
+    ],
+    "prior_units": 3,
+    "prior_records": 2913,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "xgboost",
+    "site": "T01",
+    "seed": 101,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      0.0021719296600350604,
+      0.006775248877307281,
+      0.013615067227003551,
+      0.022729926309993948
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "xgboost",
+    "site": "T01",
+    "seed": 202,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      0.0021719296600350604,
+      0.006775248877307281,
+      0.013615067227003551,
+      0.022729926309993948
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "xgboost",
+    "site": "T01",
+    "seed": 303,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      0.0021719296600350604,
+      0.006775248877307281,
+      0.013615067227003551,
+      0.022729926309993948
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "xgboost",
+    "site": "T11",
+    "seed": 101,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      0.001992844953436335,
+      0.006205062964778403,
+      0.012636654034026177,
+      0.021287618161179595
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "xgboost",
+    "site": "T11",
+    "seed": 202,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      0.001992844953436335,
+      0.006205062964778403,
+      0.012636654034026177,
+      0.021287618161179595
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "xgboost",
+    "site": "T11",
+    "seed": 303,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      0.001992844953436335,
+      0.006205062964778403,
+      0.012636654034026177,
+      0.021287618161179595
+    ],
+    "prior_units": 3,
+    "prior_records": 2895,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "xgboost",
+    "site": "T21",
+    "seed": 101,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.000442673956029684,
+      0.0011844866600312918,
+      0.004881481848182924,
+      0.010643320772782744
+    ],
+    "prior_units": 3,
+    "prior_records": 2913,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "xgboost",
+    "site": "T21",
+    "seed": 202,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.000442673956029684,
+      0.0011844866600312918,
+      0.004881481848182924,
+      0.010643320772782744
+    ],
+    "prior_units": 3,
+    "prior_records": 2913,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Hill of Towie",
+    "model": "xgboost",
+    "site": "T21",
+    "seed": 303,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.000442673956029684,
+      0.0011844866600312918,
+      0.004881481848182924,
+      0.010643320772782744
+    ],
+    "prior_units": 3,
+    "prior_records": 2913,
+    "latest_prior_target": 1455493800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-1 C",
+    "seed": 1001,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      0.00021026788329345808,
+      0.0007307922689913903,
+      0.0015364866213927394,
+      0.002535607600582694
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-1 C",
+    "seed": 1002,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      0.00021026788329345808,
+      0.0007307922689913903,
+      0.0015364866213927394,
+      0.002535607600582694
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-1 C",
+    "seed": 1003,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      0.00021026788329345808,
+      0.0007307922689913903,
+      0.0015364866213927394,
+      0.002535607600582694
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-1 C",
+    "seed": 1004,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      0.00021026788329345808,
+      0.0007307922689913903,
+      0.0015364866213927394,
+      0.002535607600582694
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-1 C",
+    "seed": 1005,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      0.00021026788329345808,
+      0.0007307922689913903,
+      0.0015364866213927394,
+      0.002535607600582694
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-11",
+    "seed": 1001,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.00506091687725741,
+      0.0095787689704808,
+      0.04391905754321461,
+      0.09795994884094411
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-11",
+    "seed": 1002,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.00506091687725741,
+      0.0095787689704808,
+      0.04391905754321461,
+      0.09795994884094411
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-11",
+    "seed": 1003,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.00506091687725741,
+      0.0095787689704808,
+      0.04391905754321461,
+      0.09795994884094411
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-11",
+    "seed": 1004,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.00506091687725741,
+      0.0095787689704808,
+      0.04391905754321461,
+      0.09795994884094411
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-11",
+    "seed": 1005,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.00506091687725741,
+      0.0095787689704808,
+      0.04391905754321461,
+      0.09795994884094411
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-12",
+    "seed": 1001,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      1.0501736858854235e-06,
+      2.7621737191813214e-05,
+      7.390595066798729e-05,
+      0.00013993099795212794
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-12",
+    "seed": 1002,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      1.0501736858854235e-06,
+      2.7621737191813214e-05,
+      7.390595066798729e-05,
+      0.00013993099795212794
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-12",
+    "seed": 1003,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      1.0501736858854235e-06,
+      2.7621737191813214e-05,
+      7.390595066798729e-05,
+      0.00013993099795212794
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-12",
+    "seed": 1004,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      1.0501736858854235e-06,
+      2.7621737191813214e-05,
+      7.390595066798729e-05,
+      0.00013993099795212794
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-12",
+    "seed": 1005,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      1.0501736858854235e-06,
+      2.7621737191813214e-05,
+      7.390595066798729e-05,
+      0.00013993099795212794
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-14",
+    "seed": 1001,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      7.371235569966939e-05,
+      0.0002519939504955856,
+      0.0005192322130975218,
+      0.0008683357599796049
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-14",
+    "seed": 1002,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      7.371235569966939e-05,
+      0.0002519939504955856,
+      0.0005192322130975218,
+      0.0008683357599796049
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-14",
+    "seed": 1003,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      7.371235569966939e-05,
+      0.0002519939504955856,
+      0.0005192322130975218,
+      0.0008683357599796049
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-14",
+    "seed": 1004,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      7.371235569966939e-05,
+      0.0002519939504955856,
+      0.0005192322130975218,
+      0.0008683357599796049
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "lstm",
+    "site": "15/9-F-14",
+    "seed": 1005,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      7.371235569966939e-05,
+      0.0002519939504955856,
+      0.0005192322130975218,
+      0.0008683357599796049
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-1 C",
+    "seed": 1001,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      0.00028786934148203514,
+      0.0012637125486802334,
+      0.002514205244790076,
+      0.0036979304312147305
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-1 C",
+    "seed": 1002,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      0.00028786934148203514,
+      0.0012637125486802334,
+      0.002514205244790076,
+      0.0036979304312147305
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-1 C",
+    "seed": 1003,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      0.00028786934148203514,
+      0.0012637125486802334,
+      0.002514205244790076,
+      0.0036979304312147305
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-1 C",
+    "seed": 1004,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      0.00028786934148203514,
+      0.0012637125486802334,
+      0.002514205244790076,
+      0.0036979304312147305
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-1 C",
+    "seed": 1005,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      0.00028786934148203514,
+      0.0012637125486802334,
+      0.002514205244790076,
+      0.0036979304312147305
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-11",
+    "seed": 1001,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      0.008759417514156364,
+      0.021651560592497163,
+      0.04171266393284204,
+      0.06928391591517978
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-11",
+    "seed": 1002,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      0.008759417514156364,
+      0.021651560592497163,
+      0.04171266393284204,
+      0.06928391591517978
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-11",
+    "seed": 1003,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      0.008759417514156364,
+      0.021651560592497163,
+      0.04171266393284204,
+      0.06928391591517978
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-11",
+    "seed": 1004,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      0.008759417514156364,
+      0.021651560592497163,
+      0.04171266393284204,
+      0.06928391591517978
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-11",
+    "seed": 1005,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      0.008759417514156364,
+      0.021651560592497163,
+      0.04171266393284204,
+      0.06928391591517978
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-12",
+    "seed": 1001,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      1.4187155025883164e-05,
+      6.237751662599362e-05,
+      0.0001363946042482462,
+      0.0002383914650856656
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-12",
+    "seed": 1002,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      1.4187155025883164e-05,
+      6.237751662599362e-05,
+      0.0001363946042482462,
+      0.0002383914650856656
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-12",
+    "seed": 1003,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      1.4187155025883164e-05,
+      6.237751662599362e-05,
+      0.0001363946042482462,
+      0.0002383914650856656
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-12",
+    "seed": 1004,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      1.4187155025883164e-05,
+      6.237751662599362e-05,
+      0.0001363946042482462,
+      0.0002383914650856656
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-12",
+    "seed": 1005,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      1.4187155025883164e-05,
+      6.237751662599362e-05,
+      0.0001363946042482462,
+      0.0002383914650856656
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-14",
+    "seed": 1001,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -2.172185206577999e-05,
+      3.6409387930322797e-05,
+      0.00015926311639538021,
+      0.0003277392986837425
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-14",
+    "seed": 1002,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -2.172185206577999e-05,
+      3.6409387930322797e-05,
+      0.00015926311639538021,
+      0.0003277392986837425
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-14",
+    "seed": 1003,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -2.172185206577999e-05,
+      3.6409387930322797e-05,
+      0.00015926311639538021,
+      0.0003277392986837425
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-14",
+    "seed": 1004,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -2.172185206577999e-05,
+      3.6409387930322797e-05,
+      0.00015926311639538021,
+      0.0003277392986837425
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "transformer",
+    "site": "15/9-F-14",
+    "seed": 1005,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -2.172185206577999e-05,
+      3.6409387930322797e-05,
+      0.00015926311639538021,
+      0.0003277392986837425
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-1 C",
+    "seed": 1001,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      0.0001469900843028407,
+      0.0008260322097454853,
+      0.0018067465985403153,
+      0.003042073734923371
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-1 C",
+    "seed": 1002,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      0.0001469900843028407,
+      0.0008260322097454853,
+      0.0018067465985403153,
+      0.003042073734923371
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-1 C",
+    "seed": 1003,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      0.0001469900843028407,
+      0.0008260322097454853,
+      0.0018067465985403153,
+      0.003042073734923371
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-1 C",
+    "seed": 1004,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      0.0001469900843028407,
+      0.0008260322097454853,
+      0.0018067465985403153,
+      0.003042073734923371
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-1 C",
+    "seed": 1005,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      0.0001469900843028407,
+      0.0008260322097454853,
+      0.0018067465985403153,
+      0.003042073734923371
+    ],
+    "prior_units": 15,
+    "prior_records": 945,
+    "latest_prior_target": 1451088000000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-11",
+    "seed": 1001,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.04431237829334233,
+      -0.05311432466853586,
+      -0.026405839125580595,
+      0.035813078335523475
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-11",
+    "seed": 1002,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.04431237829334233,
+      -0.05311432466853586,
+      -0.026405839125580595,
+      0.035813078335523475
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-11",
+    "seed": 1003,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.04431237829334233,
+      -0.05311432466853586,
+      -0.026405839125580595,
+      0.035813078335523475
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-11",
+    "seed": 1004,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.04431237829334233,
+      -0.05311432466853586,
+      -0.026405839125580595,
+      0.035813078335523475
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-11",
+    "seed": 1005,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.04431237829334233,
+      -0.05311432466853586,
+      -0.026405839125580595,
+      0.035813078335523475
+    ],
+    "prior_units": 15,
+    "prior_records": 1509,
+    "latest_prior_target": 1460332800000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-12",
+    "seed": 1001,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -4.392365061317094e-05,
+      -1.3518583552782775e-05,
+      9.075562009230932e-05,
+      0.0002644940320825394
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-12",
+    "seed": 1002,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -4.392365061317094e-05,
+      -1.3518583552782775e-05,
+      9.075562009230932e-05,
+      0.0002644940320825394
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-12",
+    "seed": 1003,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -4.392365061317094e-05,
+      -1.3518583552782775e-05,
+      9.075562009230932e-05,
+      0.0002644940320825394
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-12",
+    "seed": 1004,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -4.392365061317094e-05,
+      -1.3518583552782775e-05,
+      9.075562009230932e-05,
+      0.0002644940320825394
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-12",
+    "seed": 1005,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -4.392365061317094e-05,
+      -1.3518583552782775e-05,
+      9.075562009230932e-05,
+      0.0002644940320825394
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-14",
+    "seed": 1001,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.00027291429120342663,
+      -0.00047528496187487405,
+      -0.0005809410029682368,
+      -0.0005852187657939703
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-14",
+    "seed": 1002,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.00027291429120342663,
+      -0.00047528496187487405,
+      -0.0005809410029682368,
+      -0.0005852187657939703
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-14",
+    "seed": 1003,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.00027291429120342663,
+      -0.00047528496187487405,
+      -0.0005809410029682368,
+      -0.0005852187657939703
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-14",
+    "seed": 1004,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.00027291429120342663,
+      -0.00047528496187487405,
+      -0.0005809410029682368,
+      -0.0005852187657939703
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  },
+  {
+    "dataset": "Volve",
+    "model": "xgboost",
+    "site": "15/9-F-14",
+    "seed": 1005,
+    "method": "MLP",
+    "initial_risk": [
+      0.0,
+      -0.00027291429120342663,
+      -0.00047528496187487405,
+      -0.0005809410029682368,
+      -0.0005852187657939703
+    ],
+    "prior_units": 15,
+    "prior_records": 4062,
+    "latest_prior_target": 1444003200000000000
+  }
+]

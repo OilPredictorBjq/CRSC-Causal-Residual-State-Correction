@@ -1,0 +1,72 @@
+{
+  "oil_transformer_1": {
+    "method": "KF",
+    "q": 0.1,
+    "r": 100.0
+  },
+  "oil_lstm_1": {
+    "method": "KF",
+    "q": 0.1,
+    "r": 100.0
+  },
+  "oil_xgboost_1": {
+    "method": "KF",
+    "q": 10000.0,
+    "r": 1000000.0
+  },
+  "oil_transformer_7": {
+    "method": "KF",
+    "q": 0.03162277660168379,
+    "r": 316.22776601683796
+  },
+  "oil_lstm_7": {
+    "method": "KF",
+    "q": 1.0,
+    "r": 1000.0
+  },
+  "oil_xgboost_7": {
+    "method": "KF",
+    "q": 1.0,
+    "r": 100.0
+  },
+  "oil_transformer_14": {
+    "method": "KF",
+    "q": 0.03162277660168379,
+    "r": 316.22776601683796
+  },
+  "oil_lstm_14": {
+    "method": "KF",
+    "q": 1.0,
+    "r": 10000.0
+  },
+  "oil_xgboost_14": {
+    "method": "KF",
+    "q": 10000.0,
+    "r": 10000000.0
+  },
+  "wind_lstm_1": {
+    "method": "KF",
+    "q": 1.0,
+    "r": 100.0
+  },
+  "wind_lstm_6": {
+    "method": "KF",
+    "q": 0.0001,
+    "r": 100.0
+  },
+  "wind_transformer_1": {
+    "method": "EWMA",
+    "alpha": 0.05
+  },
+  "wind_transformer_6": {
+    "method": "EWMA",
+    "alpha": 0.05
+  },
+  "wind_xgboost_1": {
+    "method": "EWMA",
+    "alpha": 0.05
+  },
+  "wind_xgboost_6": {
+    "method": "Identity"
+  }
+}

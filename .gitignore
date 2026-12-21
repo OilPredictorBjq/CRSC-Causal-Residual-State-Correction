@@ -1,0 +1,39 @@
+# Local manuscripts and submission materials
+*.pdf
+*.tex
+*.bib
+*.bbl
+*.cls
+*.sty
+*.bst
+*.docx
+*.zip
+*.rar
+*.7z
+manuscript/
+submission/
+
+# Provider downloads, local runs and training artifacts
+data/raw/
+data/processed/
+outputs/
+runs/
+*.xlsx
+*.log
+*.pkl
+*.joblib
+*.keras
+*.h5
+*.ckpt
+
+# Environment and caches
+.venv/
+.env*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
