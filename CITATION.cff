@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata in this file."
+type: software
+title: "CRSC: Causal Residual-State Correction for Industrial Time-Series Forecasting"
+version: "1.0.0"
+license: MIT
+abstract: >-
+  CRSC corrects industrial time-series forecasts using available observation
+  feedback while keeping the baseline forecaster fixed. The framework combines
+  residual-state updates, correction-strength selection, and operating-state
+  constraints. This software includes the implementation, selected experimental
+  configurations, archived forecast streams, reference results, reproduction
+  commands, and selected visualization scripts for the Volve oil-production
+  and Hill of Towie wind-power evaluations. Provider-supplied raw datasets are
+  obtained from the sources documented in the repository.
+authors:
+  - given-names: "Jiaqi"
+    family-names: "Bian"
+    affiliation: "School of Future Technology, Yangtze University, Jingzhou, 434020, Hubei, China"
+  - given-names: "Jian"
+    family-names: "Zou"
+    affiliation: "School of Information and Mathematics, Yangtze University, Jingzhou, 434023, Hubei, China"
+    orcid: "https://orcid.org/0000-0001-7897-7151"
+  - given-names: "Tao"
+    family-names: "Zhang"
+    affiliation: "School of Information and Mathematics, Yangtze University, Jingzhou, 434023, Hubei, China"
+  - given-names: "Jiahe"
+    family-names: "Hu"
+    affiliation: "School of Information and Mathematics, Yangtze University, Jingzhou, 434023, Hubei, China"
+  - given-names: "Xiao"
+    family-names: "Li"
+    affiliation: "School of Information and Mathematics, Yangtze University, Jingzhou, 434023, Hubei, China"
+repository-code: "https://github.com/OilPredictorBjq/CRSC-Causal-Residual-State-Correction"
+keywords:
+  - industrial time-series forecasting
+  - residual correction
+  - Kalman filtering
+  - observation feedback
+  - operating-state constraints
+  - oil production
+  - wind power

@@ -108,4 +108,11 @@ tests/         focused tests of timing, feedback, and prefix invariance
 reproduce.py   unified command-line entry point
 ```
 
-A reuse license has not yet been assigned.
+## Citation
+
+Software citation metadata are provided in [CITATION.cff](CITATION.cff).
+
+## License
+
+The CRSC software is licensed under the [MIT License](LICENSE). Dataset use
+remains subject to the original providers' terms; see [data/README.md](data/README.md).
