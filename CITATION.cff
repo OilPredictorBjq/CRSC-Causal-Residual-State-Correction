@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it using the metadata in this file."
 type: software
 title: "CRSC: Causal Residual-State Correction for Industrial Time-Series Forecasting"
-version: "1.0.0"
+version: "1.0.1"
 license: MIT
 abstract: >-
   CRSC corrects industrial time-series forecasts using available observation

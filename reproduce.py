@@ -11,6 +11,7 @@ TASKS = {
     'metrics': [sys.executable, '-m', 'experiments.metrics'],
     'primary': [sys.executable, '-m', 'experiments.primary'],
     'comparisons': [sys.executable, '-m', 'experiments.comparisons'],
+    'volve-ewma': [sys.executable, '-m', 'experiments.volve_ewma'],
     'feedback': [sys.executable, '-m', 'experiments.comparisons', '--feedback'],
     'diagnostics': [sys.executable, '-m', 'experiments.diagnostics'],
     'robustness': [sys.executable, '-m', 'experiments.robustness'],

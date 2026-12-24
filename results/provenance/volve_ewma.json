@@ -1,0 +1,162 @@
+{
+  "scope": "Fixed-strength Volve residual-KF versus EWMA at 1, 7, and 14 days; no refitting or reselection.",
+  "sources_1_and_14_days": [
+    {
+      "case": "oil_transformer_1",
+      "source_group": "h1_transformer_evaluation",
+      "completed_utc": "2026-09-28T05:03:21.942643+00:00",
+      "alpha": 0.05,
+      "ewma_selection_units_in_manifest": 60,
+      "evaluation_units": 20,
+      "scored_predictions": 4020,
+      "source_sha256": {
+        "manifest.json": "e8406e75c16947d319cdb1231bebe034c457f37e0b1b2712b8734e787bc09939",
+        "metrics.csv": "3fab843b73629161554cf58610a0d7001f27c06e9d18a81acae6ef8b16f9784e",
+        "predictions.csv.gz": "a3f5811e0fc80d5421e8b712f993724f3460fa060c7a5e4c0259151274400a10"
+      },
+      "current_stream_keys_match": true,
+      "max_abs_current_stream_difference": {
+        "base": 5.684341886080802e-14,
+        "fixed": 5.684341886080802e-14
+      },
+      "actual_max_abs_difference": 0.0
+    },
+    {
+      "case": "oil_lstm_1",
+      "source_group": "h1_lstm_evaluation",
+      "completed_utc": "2026-09-28T05:28:42.432199+00:00",
+      "alpha": 0.05,
+      "ewma_selection_units_in_manifest": null,
+      "evaluation_units": 20,
+      "scored_predictions": 4020,
+      "source_sha256": {
+        "manifest.json": "3f6caed53728e8111a276a30d396bf874d66b0d51580eafc3eba2566b3eb58d4",
+        "metrics.csv": "310f9be7bfa070aa4decf554679f29cfd34d8753f5a9ec5e5661e11b26a89758",
+        "predictions.csv.gz": "2a30396d334376c7bf5082918b0de3b1e741f931a1df8da195f10b099fe82c75"
+      },
+      "current_stream_keys_match": true,
+      "max_abs_current_stream_difference": {
+        "base": 5.684341886080802e-14,
+        "fixed": 5.684341886080802e-14
+      },
+      "actual_max_abs_difference": 0.0
+    },
+    {
+      "case": "oil_xgboost_1",
+      "source_group": "h1_xgboost_evaluation",
+      "completed_utc": "2026-09-28T05:30:55.563949+00:00",
+      "alpha": 0.1,
+      "ewma_selection_units_in_manifest": null,
+      "evaluation_units": 20,
+      "scored_predictions": 4020,
+      "source_sha256": {
+        "manifest.json": "4c5d70ae98e21e997da09cc291aa371295939db433e6b1da8467fe3da3ff05bf",
+        "metrics.csv": "682b2555cb1bc9173045c71eaa449993afcfef45be181f493860e268f68bffee",
+        "predictions.csv.gz": "eaa3610c84f460173d191afa99f55712c64d04456b04c4e20be302a1616d6d3e"
+      },
+      "current_stream_keys_match": true,
+      "max_abs_current_stream_difference": {
+        "base": 5.684341886080802e-14,
+        "fixed": 5.684341886080802e-14
+      },
+      "actual_max_abs_difference": 0.0
+    },
+    {
+      "case": "oil_transformer_14",
+      "source_group": "h14_transformer_evaluation",
+      "completed_utc": "2026-09-27T12:51:41.474421+00:00",
+      "alpha": 0.05,
+      "ewma_selection_units_in_manifest": 60,
+      "evaluation_units": 20,
+      "scored_predictions": 4020,
+      "source_sha256": {
+        "manifest.json": "fc8373abea3ec6141b9359c57880c5da702cc3fcf5303875cc99a7b23a49111d",
+        "metrics.csv": "7b2cc95cd867690d045c0b4146f9edd1f564c21545cf3c770cd7512e2ca9c261",
+        "predictions.csv.gz": "c1352bf9221a841403af0d572b5f994618a5cbadbb4deca84920a450d8bba49d"
+      },
+      "current_stream_keys_match": true,
+      "max_abs_current_stream_difference": {
+        "base": 5.684341886080802e-14,
+        "fixed": 5.684341886080802e-14
+      },
+      "actual_max_abs_difference": 0.0
+    },
+    {
+      "case": "oil_lstm_14",
+      "source_group": "h14_lstm_evaluation",
+      "completed_utc": "2026-09-27T13:22:07.861803+00:00",
+      "alpha": 0.05,
+      "ewma_selection_units_in_manifest": null,
+      "evaluation_units": 20,
+      "scored_predictions": 4020,
+      "source_sha256": {
+        "manifest.json": "6bd0b07ffdfe4e6e4744f35acaad1d0a2263bd66815192c5dbb26c1c26b6ae9a",
+        "metrics.csv": "be9a6d588d79b659c2ceb2f5b54b25500e2bfe53dcdb41817cbd987efcfda45c",
+        "predictions.csv.gz": "72749041e0b9a9ac9730cd8eec0e90505c9d34f5079d82caa581e89fd979dbee"
+      },
+      "current_stream_keys_match": true,
+      "max_abs_current_stream_difference": {
+        "base": 5.684341886080802e-14,
+        "fixed": 5.684341886080802e-14
+      },
+      "actual_max_abs_difference": 0.0
+    },
+    {
+      "case": "oil_xgboost_14",
+      "source_group": "h14_xgboost_evaluation",
+      "completed_utc": "2026-09-27T13:24:36.100795+00:00",
+      "alpha": 0.05,
+      "ewma_selection_units_in_manifest": null,
+      "evaluation_units": 20,
+      "scored_predictions": 4020,
+      "source_sha256": {
+        "manifest.json": "99cc97cd0fad038143e7dfd90533140ad585ad72f83cdb42b0d754975033d239",
+        "metrics.csv": "782a6ab2b3c005cfcf43ed4e2e9adac20d4b07e482f0105158fd973fbf089b4b",
+        "predictions.csv.gz": "e113b40b45eaa3354672e6301a2110e93916028be3e151eb9cf8fe3a6612ca93"
+      },
+      "current_stream_keys_match": true,
+      "max_abs_current_stream_difference": {
+        "base": 5.684341886080802e-14,
+        "fixed": 5.684341886080802e-14
+      },
+      "actual_max_abs_difference": 0.0
+    }
+  ],
+  "sources_7_days": {
+    "settings": "configs/comparison_filters.json",
+    "scores": "results/comparisons/A_units.csv",
+    "filter": "dataset=Volve, method=EWMA, mode=fixed",
+    "evaluation_units": 60,
+    "source_sha256": {
+      "configs/comparison_filters.json": "60b765c3abcb71c21eef93c60366864aa6daeb23d7c92df61698f3e30bf8ee15",
+      "results/comparisons/A_units.csv": "e881c3c661a6422087071872780458cf2c295a8104b586f84d9488757dc1d838"
+    }
+  },
+  "current_archive_inputs_sha256": {
+    "configs/streams.csv": "19644d8dfb3893b03dc144b5d58f43e5cd6bd6bd54493376f59f72103771db99",
+    "configs/corrections.json": "132b6b96b08ff687d7ab557a4811b9640be7008396066a10ecdb11f50d2020e8",
+    "results/unit_metrics.csv": "62cbdf87aab34247670a4b27b437f602599eff131b684bafd40787f3e96e93f9",
+    "results/streams/oil_evaluation.csv.gz": "f9de849dd43a2f5c64246e36c7891671161a2b45a95e179c2977924cbf460978"
+  },
+  "generated_reference_files_sha256": {
+    "configs/volve_ewma.json": "0c5a3a3ce87005addf573a1066b6bd708e90db54932b545a8774b7c78f030ccf",
+    "results/comparisons/volve_ewma_units.csv": "6e46216735e1570681801d26b48636c82c256bd8eeb7934c8c0699533d6a7390",
+    "results/comparisons/volve_ewma_cases.csv": "a4d5e236fb4791e685574a2c4cf7dd6b9605b8102360586b393c0c8ccc0643af",
+    "results/comparisons/volve_ewma_predictions.csv.gz": "a779d61d605af13f0b71ac2198db8be35a7b7c1b369bf58d8710a734d2350824"
+  },
+  "aggregation": "RMSE and MAE per well-seed unit, then the unweighted mean of 20 units per model-horizon case.",
+  "new_prediction_columns": {
+    "id": "Existing evaluation-stream identifier",
+    "issue": "UTC nanoseconds",
+    "target": "UTC nanoseconds",
+    "ewma": "Fixed-strength EWMA oil forecast in the archived target units"
+  },
+  "trajectory_reference_scope": "1-day and 14-day EWMA only: 120 units and 24,120 scored forecasts. Seven-day EWMA uses existing unit-level references.",
+  "comparison_claims": {
+    "kf_lower_rmse_cases": 7,
+    "total_cases": 9,
+    "transformer_14_day_ewma_minus_kf_rmse_rounded": "5.05",
+    "lstm_14_day_ewma_minus_kf_rmse_rounded": "3.90"
+  },
+  "comparison_interpretation": "Numerical ordering, not a statistical-significance test."
+}

@@ -33,4 +33,8 @@ For Fig. 9, `python reproduce.py --task gating` separately checks `results/diagn
 | Appendix Table B.9, raw-target wind sensitivity | `results/streams/wind_evaluation.csv.gz` | `python reproduce.py --task metrics` |
 | Supplementary Tables S1–S5 | `results/unit_metrics.csv`, `results/table5.csv`, `results/comparisons/`, `results/runtime/` | See `docs/reproduction.md` |
 
+## Cross-Horizon Volve KF/EWMA Comparison
+
+`python reproduce.py --task volve-ewma` checks the fixed-strength comparison at all nine model-horizon combinations using `configs/volve_ewma.json`, `configs/corrections.json`, and the archived Volve streams. Reference scores are in `results/comparisons/volve_ewma_units.csv` and `volve_ewma_cases.csv`; retained 1-/14-day EWMA forecasts are in `results/comparisons/volve_ewma_predictions.csv.gz`. The task verifies the reported 7/9 RMSE ordering and the 14-day differences of 5.05 and 3.90. See [scope and provenance](volve_ewma.md).
+
 Run `python reproduce.py --all` to execute the archived result checks and tests in sequence. Recomputed files are written to the ignored `outputs/` directory; reference files under `results/` are read-only inputs.

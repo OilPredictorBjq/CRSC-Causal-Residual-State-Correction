@@ -59,9 +59,17 @@ python reproduce.py --task metrics --task primary --task comparisons
 python reproduce.py --task diagnostics --task feedback --task gating
 ```
 
-Available tasks are `tests`, `metrics`, `primary`, `comparisons`, `feedback`, `diagnostics`, `robustness`, `gating`, and `benchmark`. The meanings, outputs, reference files, and links to manuscript tables and figures are listed in [`docs/reproduction.md`](docs/reproduction.md) and [`docs/paper_artifact_map.md`](docs/paper_artifact_map.md).
+Available tasks are `tests`, `metrics`, `primary`, `comparisons`, `volve-ewma`, `feedback`, `diagnostics`, `robustness`, `gating`, and `benchmark`. The meanings, outputs, reference files, and links to manuscript tables and figures are listed in [`docs/reproduction.md`](docs/reproduction.md) and [`docs/paper_artifact_map.md`](docs/paper_artifact_map.md).
 
 Recomputed files are written to the ignored `outputs/` directory. The reference files under `results/` are read-only inputs. The evaluation reports RMSE, MAE, WAPE, MAPE, and P95AE, computing each metric per evaluation unit before equal-weight aggregation.
+
+The fixed-strength Volve KF/EWMA comparison across all nine model-horizon cases can also be checked separately:
+
+```bash
+python reproduce.py --task volve-ewma
+```
+
+This replays the selected EWMA settings and verifies the reported 7/9 RMSE ordering and the 14-day RMSE differences of 5.05 and 3.90. See the [reference-data provenance](docs/volve_ewma.md).
 
 ## Visualization
 

@@ -1,0 +1,29 @@
+{
+  "oil_lstm_1": {
+    "alpha": 0.05
+  },
+  "oil_lstm_14": {
+    "alpha": 0.05
+  },
+  "oil_lstm_7": {
+    "alpha": 0.05
+  },
+  "oil_transformer_1": {
+    "alpha": 0.05
+  },
+  "oil_transformer_14": {
+    "alpha": 0.05
+  },
+  "oil_transformer_7": {
+    "alpha": 0.05
+  },
+  "oil_xgboost_1": {
+    "alpha": 0.1
+  },
+  "oil_xgboost_14": {
+    "alpha": 0.05
+  },
+  "oil_xgboost_7": {
+    "alpha": 0.1
+  }
+}

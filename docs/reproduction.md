@@ -30,6 +30,7 @@ python reproduce.py --task benchmark --measure-runtime
 | `metrics` | Per-unit RMSE, MAE, WAPE, MAPE, and P95AE; equal-weight case summaries; raw-target wind sensitivity | `unit_scores.csv`, `case_scores.csv` |
 | `primary` | Baseline, fixed, adaptive, and selected-strength streams; direct-output KF and latest-residual controls | `replay_differences.csv`, `table4.csv` |
 | `comparisons` | Six residual estimators and Table 5 values | `A_units.csv`, `estimator_scores.csv`, `table5.csv` |
+| `volve-ewma` | Fixed-strength KF/EWMA across nine Volve cases; all 180 unit scores and 24,120 retained 1-/14-day EWMA predictions | `volve_ewma_units.csv`, `volve_ewma_cases.csv`, `volve_ewma_checks.csv` |
 | `feedback` | Delayed and randomly missing feedback comparisons | `B_units.csv`, `feedback_masks.csv`, `feedback_conditions.csv` |
 | `diagnostics` | Signed errors, autocorrelation, Ljung-Box results, NIS, and paired wind intervals | `errors.csv`, `nis.csv`, `paired_intervals.csv` |
 | `robustness` | Future-label perturbations | `fixed_future_labels.csv`, `adaptive_future_labels.csv` |
@@ -51,6 +52,7 @@ Each Volve case contains four wells and five evaluation seeds; each wind case co
 - The archived primary replay covers 234 evaluation streams and checks the reconstructed base, fixed, adaptive, and selected-strength outputs.
 - Table 4 uses 60 Volve Transformer units. At the 7-day horizon, the macro-averaged RMSE values are 71.307 for the baseline, 71.551 for direct-output KF, 75.946 for the latest residual, and 65.941 for residual KF.
 - Table 5 contains 72 reported entries. Its reference comparison data include 60 oil and 27 wind evaluation units across the six residual estimators.
+- The cross-horizon Volve comparison replays fixed-strength KF and EWMA at 1, 7, and 14 days. It checks that KF has lower macro RMSE in 7/9 cases and that the 14-day differences (EWMA minus KF) round to 5.05 for Transformer and 3.90 for LSTM. Both RMSE and MAE are retained; see [provenance and scope](volve_ewma.md).
 - The feedback comparison uses 20 oil and nine wind units. Its masks are shared across estimators and baseline seeds at each site and feedback condition.
 - Future-label checks cover 1,620 fixed-strength perturbations and 702 adaptive-strength prefix-invariance checks.
 - The wind MAE reductions average 8.31% against the clipped target and 8.23% against the raw target.
